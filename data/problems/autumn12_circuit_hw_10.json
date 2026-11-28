@@ -1,0 +1,112 @@
+{
+  "id": "autumn12_circuit_hw_10",
+  "chapter": "秋季课时12：电流、电阻及电路的串并联",
+  "title": "多10-电流表和电压表多量程改装",
+  "type": "multiple-choice",
+  "question": "图甲表头 \\(R_{g1}=200\\,\\Omega\\)、\\(I_{g1}=2\\,\\mathrm{mA}\\)，量程为 1 A 与 0.1 A；图乙表头 \\(R_{g2}=500\\,\\Omega\\)、\\(I_{g2}=1\\,\\mathrm{mA}\\)，量程为 10 V 与 100 V。判断正确的是（多选）。",
+  "options": [
+    "A. \\(R_1\\approx0.85\\,\\Omega\\)",
+    "B. \\(R_2\\approx3.67\\,\\Omega\\)",
+    "C. \\(R_3=9500\\,\\Omega\\)",
+    "D. \\(R_4=900000\\,\\Omega\\)"
+  ],
+  "answer": "BC",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "按每个端口的实际串并联关系分别列满偏条件。",
+    "sharedFormula": "\\[I_g(R_g+R_2)=(1-I_g)R_1,\\quad I_gR_g=(0.1-I_g)(R_1+R_2)\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "shared-solution"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件识别与解题思路",
+      "content": "按每个端口的实际串并联关系分别列满偏条件。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[I_g(R_g+R_2)=(1-I_g)R_1,\\quad I_gR_g=(0.1-I_g)(R_1+R_2)\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "由 0.1 A 挡得 \\(R_1+R_2=I_gR_g/(0.1-I_g)\\approx4.0816\\,\\Omega\\)；由 1 A 挡得 \\((1-I_g)R_1=I_g(R_g+R_2)\\)。联立得 \\(R_1\\approx0.41\\,\\Omega\\)、\\(R_2\\approx3.67\\,\\Omega\\)。电压表有 \\(R_3=10/0.001-500=9500\\,\\Omega\\)，\\(R_4=100/0.001-500-9500=90000\\,\\Omega\\)。故 BC。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 错误，R1 约为 0.41 Ω。\n\nB 正确。\n\nC 正确。\n\nD 错误，应为 90000 Ω。"
+    },
+    {
+      "stepId": 5,
+      "title": "答案",
+      "content": "\\[\\boxed{\\text{BC}}\\]"
+    }
+  ],
+  "knowledge": [
+    "恒定电流",
+    "电阻定律",
+    "电流表和电压表多量程改装"
+  ],
+  "practice": {
+    "title": "进阶近似题：电流表和电压表多量程改装的条件迁移",
+    "question": "保持“电流表和电压表多量程改装”的核心考点，改变一个连接方式或物理约束，重新列式并判断结果。",
+    "answer": "先按改变后的连接关系确定不变量，再完成计算或判断。",
+    "thinking": "不能只替换数字；应重新画等效电路、标明电流方向和满偏条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "circuit_model",
+    "variant": "meter_hw_10",
+    "playable": true,
+    "interactive": true,
+    "notes": "按原题显示载流、电阻或电表改装关系。",
+    "params": {
+      "voltage": {
+        "label": "电压",
+        "value": 6,
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "resistance": {
+        "label": "电阻",
+        "value": 5,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时12：电流、电阻及电路的串并联",
+    "modelId": "dc-circuit",
+    "modelName": "恒定电流与电路",
+    "familyId": "dc-meter",
+    "familyName": "meter",
+    "role": "条件变式",
+    "difficulty": 4,
+    "variantLevel": "L3",
+    "skills": [
+      "等效电路",
+      "定义式与比例推理"
+    ],
+    "prerequisites": [
+      "电荷守恒",
+      "欧姆定律"
+    ]
+  }
+}

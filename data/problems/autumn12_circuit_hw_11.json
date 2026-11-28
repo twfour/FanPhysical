@@ -1,0 +1,112 @@
+{
+  "id": "autumn12_circuit_hw_11",
+  "chapter": "秋季课时12：电流、电阻及电路的串并联",
+  "title": "多11-相同表头改装后的读数与偏角",
+  "type": "multiple-choice",
+  "question": "四个相同小量程表头分别改装为电流表 A1、A2 和电压表 V1、V2。A1 量程大于 A2，V1 量程大于 V2，按图接入电路。判断正确的是（多选）。",
+  "options": [
+    "A. A1 的读数等于 A2 的读数",
+    "B. A1 的偏转角等于 A2 的偏转角",
+    "C. V1 的读数大于 V2 的读数",
+    "D. V1 的偏转角大于 V2 的偏转角"
+  ],
+  "answer": "BC",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "两电流表并联、两电压表串联；相同表头的偏角只由流过表头的电流决定。",
+    "sharedFormula": "\\[R_A=\\frac{U_g}{I_{\\max}},\\qquad R_V=\\frac{U_{\\max}}{I_g}\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "shared-solution"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件识别与解题思路",
+      "content": "两电流表并联、两电压表串联；相同表头的偏角只由流过表头的电流决定。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[R_A=\\frac{U_g}{I_{\\max}},\\qquad R_V=\\frac{U_{\\max}}{I_g}\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "并联电流表端电压相同，量程大的内阻小，支路电流按量程比例变化，但两表所对应的规范读数均为各支路电流，图示并非相等：原题选项 A 为“读数等于”时应判错。串联电压表电流相同，量程大的内阻大、分压大，因此 V1 读数大；相同表头串联时表头电流相同，偏角相等。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 错误：并联支路电流不相等。\n\nB 正确：两表头端电压均达到同一比例的满偏电压，偏角相等。\n\nC 正确：V1 内阻更大，分压更大。\n\nD 错误：串联表头电流相同，偏角相等。"
+    },
+    {
+      "stepId": 5,
+      "title": "答案",
+      "content": "\\[\\boxed{\\text{BC}}\\]"
+    }
+  ],
+  "knowledge": [
+    "恒定电流",
+    "电阻定律",
+    "相同表头改装后的读数与偏角"
+  ],
+  "practice": {
+    "title": "进阶近似题：相同表头改装后的读数与偏角的条件迁移",
+    "question": "保持“相同表头改装后的读数与偏角”的核心考点，改变一个连接方式或物理约束，重新列式并判断结果。",
+    "answer": "先按改变后的连接关系确定不变量，再完成计算或判断。",
+    "thinking": "不能只替换数字；应重新画等效电路、标明电流方向和满偏条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "circuit_model",
+    "variant": "meter_hw_11",
+    "playable": true,
+    "interactive": true,
+    "notes": "按原题显示载流、电阻或电表改装关系。",
+    "params": {
+      "voltage": {
+        "label": "电压",
+        "value": 6,
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "resistance": {
+        "label": "电阻",
+        "value": 5,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时12：电流、电阻及电路的串并联",
+    "modelId": "dc-circuit",
+    "modelName": "恒定电流与电路",
+    "familyId": "dc-meter",
+    "familyName": "meter",
+    "role": "条件变式",
+    "difficulty": 4,
+    "variantLevel": "L3",
+    "skills": [
+      "等效电路",
+      "定义式与比例推理"
+    ],
+    "prerequisites": [
+      "电荷守恒",
+      "欧姆定律"
+    ]
+  }
+}

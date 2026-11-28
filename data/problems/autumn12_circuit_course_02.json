@@ -1,0 +1,112 @@
+{
+  "id": "autumn12_circuit_course_02",
+  "chapter": "秋季课时12：电流、电阻及电路的串并联",
+  "title": "例2-电子绕核的等效电流",
+  "type": "single-choice",
+  "question": "氢原子的电子以速率 \\(v\\) 在半径为 \\(r\\) 的圆周轨道上做匀速圆周运动，等效环形电流大小为（　）。",
+  "options": [
+    "A. \\(\\dfrac{ev}{2\\pi r}\\)",
+    "B. \\(\\dfrac{2ev}{\\pi r}\\)",
+    "C. \\(\\dfrac{ev}{r}\\)",
+    "D. \\(\\dfrac{ev}{2\\pi}\\)"
+  ],
+  "answer": "A",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "一个周期内有电荷量 \\(e\\) 通过任一截面。",
+    "sharedFormula": "\\[T=\\frac{2\\pi r}{v},\\qquad I=\\frac eT\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "shared-solution"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件识别与解题思路",
+      "content": "一个周期内有电荷量 \\(e\\) 通过任一截面。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[T=\\frac{2\\pi r}{v},\\qquad I=\\frac eT\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "代入周期得 \\(I=ev/(2\\pi r)\\)，选 A。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 正确。\n\nB 多出 4 倍。\n\nC 缺少周长因子。\n\nD 量纲不正确。"
+    },
+    {
+      "stepId": 5,
+      "title": "答案",
+      "content": "\\[\\boxed{\\text{A}}\\]"
+    }
+  ],
+  "knowledge": [
+    "恒定电流",
+    "电阻定律",
+    "电子绕核的等效电流"
+  ],
+  "practice": {
+    "title": "进阶近似题：电子绕核的等效电流的条件迁移",
+    "question": "保持“电子绕核的等效电流”的核心考点，改变一个连接方式或物理约束，重新列式并判断结果。",
+    "answer": "先按改变后的连接关系确定不变量，再完成计算或判断。",
+    "thinking": "不能只替换数字；应重新画等效电路、标明电流方向和满偏条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "circuit_model",
+    "variant": "current_course_02",
+    "playable": true,
+    "interactive": true,
+    "notes": "按原题显示载流、电阻或电表改装关系。",
+    "params": {
+      "voltage": {
+        "label": "电压",
+        "value": 6,
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "resistance": {
+        "label": "电阻",
+        "value": 5,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时12：电流、电阻及电路的串并联",
+    "modelId": "dc-circuit",
+    "modelName": "恒定电流与电路",
+    "familyId": "dc-current",
+    "familyName": "current",
+    "role": "母题",
+    "difficulty": 3,
+    "variantLevel": "L2",
+    "skills": [
+      "等效电路",
+      "定义式与比例推理"
+    ],
+    "prerequisites": [
+      "电荷守恒",
+      "欧姆定律"
+    ]
+  }
+}

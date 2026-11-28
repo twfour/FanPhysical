@@ -1,0 +1,102 @@
+{
+  "id": "autumn12_circuit_thought_01",
+  "chapter": "秋季课时12：电流、电阻及电路的串并联",
+  "title": "思考题1-灯丝冷热电阻",
+  "type": "calculation",
+  "question": "白炽灯铭牌为“220 V，100 W”，由计算得灯丝电阻 484 Ω。该值是工作时还是不工作时的电阻？两者是否相同？",
+  "options": [],
+  "answer": "484 Ω 是工作时的热电阻，冷态电阻更小。",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "铭牌数据对应额定工作状态；金属电阻率随温度升高而增大。",
+    "sharedFormula": "\\[R_{\\text{热}}=\\frac{U_N^2}{P_N}=\\frac{220^2}{100}=484\\,\\Omega\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "shared-solution"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件识别与解题思路",
+      "content": "铭牌数据对应额定工作状态；金属电阻率随温度升高而增大。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[R_{\\text{热}}=\\frac{U_N^2}{P_N}=\\frac{220^2}{100}=484\\,\\Omega\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "484 Ω 是灯丝达到高温并正常发光时的电阻。未工作时灯丝温度低，电阻率较小，所以冷态电阻显著小于 484 Ω。"
+    },
+    {
+      "stepId": 5,
+      "title": "答案",
+      "content": "\\[\\boxed{\\text{484 Ω 是工作时的热电阻，冷态电阻更小。}}\\]"
+    }
+  ],
+  "knowledge": [
+    "恒定电流",
+    "电阻定律",
+    "灯丝冷热电阻"
+  ],
+  "practice": {
+    "title": "进阶近似题：灯丝冷热电阻的条件迁移",
+    "question": "保持“灯丝冷热电阻”的核心考点，改变一个连接方式或物理约束，重新列式并判断结果。",
+    "answer": "先按改变后的连接关系确定不变量，再完成计算或判断。",
+    "thinking": "不能只替换数字；应重新画等效电路、标明电流方向和满偏条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "circuit_model",
+    "variant": "resistance_thought_01",
+    "playable": true,
+    "interactive": true,
+    "notes": "按原题显示载流、电阻或电表改装关系。",
+    "params": {
+      "voltage": {
+        "label": "电压",
+        "value": 6,
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "resistance": {
+        "label": "电阻",
+        "value": 5,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时12：电流、电阻及电路的串并联",
+    "modelId": "dc-circuit",
+    "modelName": "恒定电流与电路",
+    "familyId": "dc-resistance",
+    "familyName": "resistance",
+    "role": "母题",
+    "difficulty": 3,
+    "variantLevel": "L2",
+    "skills": [
+      "等效电路",
+      "定义式与比例推理"
+    ],
+    "prerequisites": [
+      "电荷守恒",
+      "欧姆定律"
+    ]
+  }
+}

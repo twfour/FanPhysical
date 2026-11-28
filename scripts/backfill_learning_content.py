@@ -272,6 +272,17 @@ MODEL_PROFILES = {
 
 
 MODEL_PROFILES.update({
+    "dc-circuit": {
+        "first": "先按节点重画等效电路，标出各支路电流，再判断串联、并联和电表量程条件",
+        "principle": r"\[I=neSv,\qquad R=\rho\frac LS,\qquad U=IR\]",
+        "misconception": "未重画等效电路便凭元件外观判断串并联，或把电动机等非纯电阻元件直接套入 U²/P",
+        "invariant": "节点连接决定电路结构；稳恒电路满足电荷守恒与回路电压关系，电表满偏时表头电流固定",
+        "reality": "电池管理、电流检测与仪表量程设计",
+        "scene": "充电设备、汽车电路、传感器和万用表都需要控制支路电流、功率损耗和测量范围。",
+        "mapping": "题目中的电源、电阻、表头与分流或分压电阻对应现实电路中的供电模块、负载和测量单元。",
+        "factors": ["真实电源具有内阻。", "导体电阻会随温度变化，电表也会对被测电路产生负载效应。"],
+        "resource": "vector",
+    },
     "electrostatics-capacitor": {
         "first": "先判断导体是否接地、电容器是否接电源以及二极管是否导通，再锁定电势、电压或电荷量中的不变量",
         "principle": r"\[\vec E_{\mathrm{导体内}}=0,\qquad C=\frac{\varepsilon S}{d},\qquad Q=CU\]",

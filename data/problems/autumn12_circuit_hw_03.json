@@ -1,0 +1,112 @@
+{
+  "id": "autumn12_circuit_hw_03",
+  "chapter": "秋季课时12：电流、电阻及电路的串并联",
+  "title": "单3-转动带电圆环的等效电流",
+  "type": "single-choice",
+  "question": "均匀带电圆环总电荷量为 \\(Q\\)，以角速度 \\(\\omega\\) 绕过圆心且垂直环面的轴转动，等效电流为（　）。",
+  "options": [
+    "A. \\(\\dfrac{Q}{S\\omega}\\)",
+    "B. \\(\\dfrac{Q\\omega}{2\\pi S}\\)",
+    "C. \\(\\dfrac{Q\\omega}{2\\pi R}\\)",
+    "D. \\(\\dfrac{Q\\omega}{2\\pi}\\)"
+  ],
+  "answer": "D",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "每转一周有总电荷量 Q 通过固定截面。",
+    "sharedFormula": "\\[T=\\frac{2\\pi}{\\omega},\\qquad I=\\frac QT\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "shared-solution"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件识别与解题思路",
+      "content": "每转一周有总电荷量 Q 通过固定截面。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[T=\\frac{2\\pi}{\\omega},\\qquad I=\\frac QT\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "所以 \\(I=Q\\omega/(2\\pi)\\)，选 D。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 量纲错误。\n\nB 不应含横截面积。\n\nC 不应含半径。\n\nD 正确。"
+    },
+    {
+      "stepId": 5,
+      "title": "答案",
+      "content": "\\[\\boxed{\\text{D}}\\]"
+    }
+  ],
+  "knowledge": [
+    "恒定电流",
+    "电阻定律",
+    "转动带电圆环的等效电流"
+  ],
+  "practice": {
+    "title": "进阶近似题：转动带电圆环的等效电流的条件迁移",
+    "question": "保持“转动带电圆环的等效电流”的核心考点，改变一个连接方式或物理约束，重新列式并判断结果。",
+    "answer": "先按改变后的连接关系确定不变量，再完成计算或判断。",
+    "thinking": "不能只替换数字；应重新画等效电路、标明电流方向和满偏条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "circuit_model",
+    "variant": "current_hw_03",
+    "playable": true,
+    "interactive": true,
+    "notes": "按原题显示载流、电阻或电表改装关系。",
+    "params": {
+      "voltage": {
+        "label": "电压",
+        "value": 6,
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "resistance": {
+        "label": "电阻",
+        "value": 5,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时12：电流、电阻及电路的串并联",
+    "modelId": "dc-circuit",
+    "modelName": "恒定电流与电路",
+    "familyId": "dc-current",
+    "familyName": "current",
+    "role": "条件变式",
+    "difficulty": 4,
+    "variantLevel": "L3",
+    "skills": [
+      "等效电路",
+      "定义式与比例推理"
+    ],
+    "prerequisites": [
+      "电荷守恒",
+      "欧姆定律"
+    ]
+  }
+}

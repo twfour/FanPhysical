@@ -1,0 +1,112 @@
+{
+  "id": "autumn12_circuit_course_04",
+  "chapter": "秋季课时12：电流、电阻及电路的串并联",
+  "title": "例4-金属导体电阻的微观模型",
+  "type": "single-choice",
+  "question": "长为 \\(L\\)、横截面积为 \\(S\\) 的导体中自由电子数密度为 \\(n\\)，电子所受阻力为 \\(kv\\)。导体两端电压为 \\(U\\)，稳态时电阻为（　）。",
+  "options": [
+    "A. \\(\\dfrac{kL}{e^2nS}\\)",
+    "B. \\(\\dfrac{kS}{e^2nL}\\)",
+    "C. \\(\\dfrac{k}{e^2nLS}\\)",
+    "D. \\(\\dfrac{kL}{enS}\\)"
+  ],
+  "answer": "A",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "稳态时电场力与阻力平衡，再代入电流微观式。",
+    "sharedFormula": "\\[e\\frac UL=kv,\\qquad I=neSv,\\qquad R=\\frac UI\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "shared-solution"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件识别与解题思路",
+      "content": "稳态时电场力与阻力平衡，再代入电流微观式。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[e\\frac UL=kv,\\qquad I=neSv,\\qquad R=\\frac UI\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "由平衡得 \\(v=eU/(kL)\\)，故 \\(I=ne^2SU/(kL)\\)，于是 \\(R=kL/(e^2nS)\\)。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 正确。\n\nB 把长度和面积位置颠倒。\n\nC 几何因子错误。\n\nD 少一个元电荷因子。"
+    },
+    {
+      "stepId": 5,
+      "title": "答案",
+      "content": "\\[\\boxed{\\text{A}}\\]"
+    }
+  ],
+  "knowledge": [
+    "恒定电流",
+    "电阻定律",
+    "金属导体电阻的微观模型"
+  ],
+  "practice": {
+    "title": "进阶近似题：金属导体电阻的微观模型的条件迁移",
+    "question": "保持“金属导体电阻的微观模型”的核心考点，改变一个连接方式或物理约束，重新列式并判断结果。",
+    "answer": "先按改变后的连接关系确定不变量，再完成计算或判断。",
+    "thinking": "不能只替换数字；应重新画等效电路、标明电流方向和满偏条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "circuit_model",
+    "variant": "resistance_course_04",
+    "playable": true,
+    "interactive": true,
+    "notes": "按原题显示载流、电阻或电表改装关系。",
+    "params": {
+      "voltage": {
+        "label": "电压",
+        "value": 6,
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "resistance": {
+        "label": "电阻",
+        "value": 5,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时12：电流、电阻及电路的串并联",
+    "modelId": "dc-circuit",
+    "modelName": "恒定电流与电路",
+    "familyId": "dc-resistance",
+    "familyName": "resistance",
+    "role": "母题",
+    "difficulty": 3,
+    "variantLevel": "L2",
+    "skills": [
+      "等效电路",
+      "定义式与比例推理"
+    ],
+    "prerequisites": [
+      "电荷守恒",
+      "欧姆定律"
+    ]
+  }
+}

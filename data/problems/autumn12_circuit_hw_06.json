@@ -1,0 +1,112 @@
+{
+  "id": "autumn12_circuit_hw_06",
+  "chapter": "秋季课时12：电流、电阻及电路的串并联",
+  "title": "多6-白炽灯伏安特性",
+  "type": "multiple-choice",
+  "question": "白炽灯的 I-U 曲线如图。A 点与原点连线和横轴成 \\(\u0007lpha\\)，A 点切线和横轴成 \\(\beta\\)。判断正确的是（多选）。",
+  "options": [
+    "A. 灯丝电阻随电压增大而增大",
+    "B. A 点电阻可表示为 \\(\\tan\\beta\\)",
+    "C. A 点电功率为 \\(U_0I_0\\)",
+    "D. A 点电阻为 \\(\\dfrac{U_0}{I_0}\\)"
+  ],
+  "answer": "ACD",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "静态电阻由原点到该点的割线决定，切线给出微分电导。",
+    "sharedFormula": "\\[R_A=\\frac{U_0}{I_0},\\qquad P_A=U_0I_0,\\qquad \\frac{\\mathrm dI}{\\mathrm dU}=\\tan\\beta\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "shared-solution"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件识别与解题思路",
+      "content": "静态电阻由原点到该点的割线决定，切线给出微分电导。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[R_A=\\frac{U_0}{I_0},\\qquad P_A=U_0I_0,\\qquad \\frac{\\mathrm dI}{\\mathrm dU}=\\tan\\beta\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "曲线随电压增大逐渐变平，说明 \\(I/U\\) 减小、R 增大。\\(\\tan\\beta\\) 是微分电导而不是电阻。C、D 直接由定义成立。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 正确。\n\nB 错误。\n\nC 正确。\n\nD 正确。"
+    },
+    {
+      "stepId": 5,
+      "title": "答案",
+      "content": "\\[\\boxed{\\text{ACD}}\\]"
+    }
+  ],
+  "knowledge": [
+    "恒定电流",
+    "电阻定律",
+    "白炽灯伏安特性"
+  ],
+  "practice": {
+    "title": "进阶近似题：白炽灯伏安特性的条件迁移",
+    "question": "保持“白炽灯伏安特性”的核心考点，改变一个连接方式或物理约束，重新列式并判断结果。",
+    "answer": "先按改变后的连接关系确定不变量，再完成计算或判断。",
+    "thinking": "不能只替换数字；应重新画等效电路、标明电流方向和满偏条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "circuit_model",
+    "variant": "iv_hw_06",
+    "playable": true,
+    "interactive": true,
+    "notes": "按原题显示载流、电阻或电表改装关系。",
+    "params": {
+      "voltage": {
+        "label": "电压",
+        "value": 6,
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "resistance": {
+        "label": "电阻",
+        "value": 5,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时12：电流、电阻及电路的串并联",
+    "modelId": "dc-circuit",
+    "modelName": "恒定电流与电路",
+    "familyId": "dc-iv",
+    "familyName": "iv",
+    "role": "条件变式",
+    "difficulty": 4,
+    "variantLevel": "L3",
+    "skills": [
+      "等效电路",
+      "定义式与比例推理"
+    ],
+    "prerequisites": [
+      "电荷守恒",
+      "欧姆定律"
+    ]
+  }
+}

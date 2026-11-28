@@ -1,0 +1,112 @@
+{
+  "id": "autumn12_circuit_hw_02",
+  "chapter": "秋季课时12：电流、电阻及电路的串并联",
+  "title": "单2-两材料电阻丝串联",
+  "type": "single-choice",
+  "question": "两材料、长度相同的电阻丝伏安特性分别为直线 1、2；把粗细不同的 a、b 串联接入电路。正确的是（　）。",
+  "options": [
+    "A. 图线 1 一定对应 a，图线 2 一定对应 b",
+    "B. 总电阻的 \\(I-U\\) 图线应在区域 III",
+    "C. 自由电子定向速率一定有 \\(v_a>v_b\\)",
+    "D. a 的热功率小于 b"
+  ],
+  "answer": "B",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "串联总电阻大于任一部分，所以总电导小于任一电阻丝的电导。",
+    "sharedFormula": "\\[k_{I-U}=\\frac1R,\\qquad R_{\\text{总}}=R_a+R_b\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "shared-solution"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件识别与解题思路",
+      "content": "串联总电阻大于任一部分，所以总电导小于任一电阻丝的电导。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[k_{I-U}=\\frac1R,\\qquad R_{\\text{总}}=R_a+R_b\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "总图线斜率最小，应落在两直线下方的区域 III。材料不同使载流子密度未知，不能只凭粗细判断漂移速率；也不能由外形直接确定两线归属和功率关系。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 条件不足。\n\nB 正确。\n\nC 条件不足。\n\nD 条件不足。"
+    },
+    {
+      "stepId": 5,
+      "title": "答案",
+      "content": "\\[\\boxed{\\text{B}}\\]"
+    }
+  ],
+  "knowledge": [
+    "恒定电流",
+    "电阻定律",
+    "两材料电阻丝串联"
+  ],
+  "practice": {
+    "title": "进阶近似题：两材料电阻丝串联的条件迁移",
+    "question": "保持“两材料电阻丝串联”的核心考点，改变一个连接方式或物理约束，重新列式并判断结果。",
+    "answer": "先按改变后的连接关系确定不变量，再完成计算或判断。",
+    "thinking": "不能只替换数字；应重新画等效电路、标明电流方向和满偏条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "circuit_model",
+    "variant": "iv_hw_02",
+    "playable": true,
+    "interactive": true,
+    "notes": "按原题显示载流、电阻或电表改装关系。",
+    "params": {
+      "voltage": {
+        "label": "电压",
+        "value": 6,
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "resistance": {
+        "label": "电阻",
+        "value": 5,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时12：电流、电阻及电路的串并联",
+    "modelId": "dc-circuit",
+    "modelName": "恒定电流与电路",
+    "familyId": "dc-iv",
+    "familyName": "iv",
+    "role": "条件变式",
+    "difficulty": 4,
+    "variantLevel": "L3",
+    "skills": [
+      "等效电路",
+      "定义式与比例推理"
+    ],
+    "prerequisites": [
+      "电荷守恒",
+      "欧姆定律"
+    ]
+  }
+}

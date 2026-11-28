@@ -1,0 +1,112 @@
+{
+  "id": "autumn12_circuit_hw_04",
+  "chapter": "秋季课时12：电流、电阻及电路的串并联",
+  "title": "单4-方形导体各向电阻",
+  "type": "single-choice",
+  "question": "均匀方形样品长、宽均为 \\(a\\)，厚为 \\(b\\)，沿 AB 方向电阻为 \\(R\\)。判断正确的是（　）。",
+  "options": [
+    "A. 沿 CD 方向电阻大于 R",
+    "B. 电阻率为 \\(\\dfrac{a^2R}{b}\\)",
+    "C. 沿 EF 方向电阻为 \\(\\dfrac baR\\)",
+    "D. 增加 a 而不改变 b，沿 AB 方向电阻不变"
+  ],
+  "answer": "D",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "AB 方向长度 a，横截面为 ab。",
+    "sharedFormula": "\\[R_{AB}=\\rho\\frac a{ab}=\\frac\\rho b\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "shared-solution"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件识别与解题思路",
+      "content": "AB 方向长度 a，横截面为 ab。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[R_{AB}=\\rho\\frac a{ab}=\\frac\\rho b\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "由此 \\(\\rho=Rb\\)，且改变 a 时长度与横截面同比变化，\\(R_{AB}\\) 不变。CD 与 AB 对称；EF 方向应为 \\(\\rho b/a^2=Rb^2/a^2\\)。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 错误。\n\nB 错误。\n\nC 错误。\n\nD 正确。"
+    },
+    {
+      "stepId": 5,
+      "title": "答案",
+      "content": "\\[\\boxed{\\text{D}}\\]"
+    }
+  ],
+  "knowledge": [
+    "恒定电流",
+    "电阻定律",
+    "方形导体各向电阻"
+  ],
+  "practice": {
+    "title": "进阶近似题：方形导体各向电阻的条件迁移",
+    "question": "保持“方形导体各向电阻”的核心考点，改变一个连接方式或物理约束，重新列式并判断结果。",
+    "answer": "先按改变后的连接关系确定不变量，再完成计算或判断。",
+    "thinking": "不能只替换数字；应重新画等效电路、标明电流方向和满偏条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "circuit_model",
+    "variant": "resistance_hw_04",
+    "playable": true,
+    "interactive": true,
+    "notes": "按原题显示载流、电阻或电表改装关系。",
+    "params": {
+      "voltage": {
+        "label": "电压",
+        "value": 6,
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "resistance": {
+        "label": "电阻",
+        "value": 5,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时12：电流、电阻及电路的串并联",
+    "modelId": "dc-circuit",
+    "modelName": "恒定电流与电路",
+    "familyId": "dc-resistance",
+    "familyName": "resistance",
+    "role": "条件变式",
+    "difficulty": 4,
+    "variantLevel": "L3",
+    "skills": [
+      "等效电路",
+      "定义式与比例推理"
+    ],
+    "prerequisites": [
+      "电荷守恒",
+      "欧姆定律"
+    ]
+  }
+}

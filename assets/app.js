@@ -727,6 +727,7 @@ var problemRuntimeScriptMap = {
   electric_potential_model: ["/fan/assets/scenes/electric-potential.js"],
   electrostatics_capacitor_model: ["/fan/assets/scenes/electrostatics-capacitor.js"],
   electric_particle_model: ["/fan/assets/scenes/electric-particle.js"],
+  circuit_model: ["/fan/assets/scenes/circuit-model.js"],
   required_one_test_model: ["/fan/assets/scenes/required-one-test.js"],
   required_two_test_model: ["/fan/assets/scenes/required-two-test.js"]
 };

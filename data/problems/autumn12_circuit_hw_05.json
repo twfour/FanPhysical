@@ -1,0 +1,112 @@
+{
+  "id": "autumn12_circuit_hw_05",
+  "chapter": "秋季课时12：电流、电阻及电路的串并联",
+  "title": "单5-两用电表改装",
+  "type": "single-choice",
+  "question": "表头 G 与电阻箱 \\(R_1,R_2\\) 构成电流、电压两用表。下列判断正确的是（　）。",
+  "options": [
+    "A. 接 ab 为电流表，R1 越大量程越大",
+    "B. 接 ab 为电压表，R1 越大量程越大",
+    "C. 接 ac 为电压表，R2 不变时 R1 越大量程越大",
+    "D. 接 ac 为电压表，R1 不变时 R2 越大量程越大"
+  ],
+  "answer": "D",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "ab 端时 R1 是分流器；ac 端时 R2 是串联扩程电阻。",
+    "sharedFormula": "\\[I_{\\max}=I_g+\\frac{I_gR_g}{R_1},\\qquad U_{\\max}=U_g+I_{\\text{总}}R_2\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "shared-solution"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件识别与解题思路",
+      "content": "ab 端时 R1 是分流器；ac 端时 R2 是串联扩程电阻。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[I_{\\max}=I_g+\\frac{I_gR_g}{R_1},\\qquad U_{\\max}=U_g+I_{\\text{总}}R_2\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "R1 墤大使电流表量程减小；接 ac 时增大 R2 会提高满偏端电压，故 D 正确。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 趋势相反。\n\nB 接法判断错误。\n\nC 增大 R1 会减小分流并改变总电流，不能得到该结论。\n\nD 正确。"
+    },
+    {
+      "stepId": 5,
+      "title": "答案",
+      "content": "\\[\\boxed{\\text{D}}\\]"
+    }
+  ],
+  "knowledge": [
+    "恒定电流",
+    "电阻定律",
+    "两用电表改装"
+  ],
+  "practice": {
+    "title": "进阶近似题：两用电表改装的条件迁移",
+    "question": "保持“两用电表改装”的核心考点，改变一个连接方式或物理约束，重新列式并判断结果。",
+    "answer": "先按改变后的连接关系确定不变量，再完成计算或判断。",
+    "thinking": "不能只替换数字；应重新画等效电路、标明电流方向和满偏条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "circuit_model",
+    "variant": "meter_hw_05",
+    "playable": true,
+    "interactive": true,
+    "notes": "按原题显示载流、电阻或电表改装关系。",
+    "params": {
+      "voltage": {
+        "label": "电压",
+        "value": 6,
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "resistance": {
+        "label": "电阻",
+        "value": 5,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时12：电流、电阻及电路的串并联",
+    "modelId": "dc-circuit",
+    "modelName": "恒定电流与电路",
+    "familyId": "dc-meter",
+    "familyName": "meter",
+    "role": "条件变式",
+    "difficulty": 4,
+    "variantLevel": "L3",
+    "skills": [
+      "等效电路",
+      "定义式与比例推理"
+    ],
+    "prerequisites": [
+      "电荷守恒",
+      "欧姆定律"
+    ]
+  }
+}
