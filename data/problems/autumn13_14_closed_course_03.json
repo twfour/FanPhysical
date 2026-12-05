@@ -1,0 +1,118 @@
+{
+  "id": "autumn13_14_closed_course_03",
+  "chapter": "秋季课时13+14：闭合电路欧姆定律",
+  "title": "课3-微型电动机堵转与运转",
+  "type": "multiple-choice",
+  "question": "调节滑动变阻器使电动机停止转动时，电流表、电压表分别为 1.0 A、1.0 V；重新调节后电动机正常运转，示数为 I、U。判断正确的是（多选）。",
+  "options": [
+    "A. 线圈内阻 \\(r=1\\,\\Omega\\)",
+    "B. \\(r<U/I\\)",
+    "C. \\(I<1.0\\,\\mathrm A\\)",
+    "D. \\(U>1.0\\,\\mathrm V\\)",
+    "E. 电压很大但不转，可能是电动机被短路"
+  ],
+  "answer": "ABCD",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "堵转时反电动势为零，电动机等效为线圈电阻；正常运转时产生反电动势。",
+    "sharedFormula": "\\[U_{堵}=I_{堵}r,\\qquad U=E_{反}+Ir\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "independent-statements"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与等效模型",
+      "content": "堵转时反电动势为零，电动机等效为线圈电阻；正常运转时产生反电动势。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[U_{堵}=I_{堵}r,\\qquad U=E_{反}+Ir\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "堵转数据给出 \\(r=1\\,\\Omega\\)。正常运转时 \\(E_{反}>0\\)，所以 \\(r=(U-E_{反})/I<U/I\\)。同一供电电路中出现反电动势后电流小于堵转电流，外电阻分压减小，电动机端电压升高。电动机若被短路，电压表示数应接近零，因此 E 不成立。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 正确。\n\nB 正确。\n\nC 正确。\n\nD 正确。\n\nE 错误。"
+    },
+    {
+      "stepId": 5,
+      "title": "结论与复核",
+      "content": "答案为 **ABCD**。复核题型、方向、单位、极限状态与原题所问均一致。"
+    }
+  ],
+  "knowledge": [
+    "闭合电路欧姆定律",
+    "微型电动机堵转与运转"
+  ],
+  "practice": {
+    "title": "进阶近似题：微型电动机堵转与运转的结构迁移",
+    "question": "保持“微型电动机堵转与运转”的核心考点，改变电源内阻、连接方式或工作状态，重新求工作点、功率或电表示数，并说明变化方向。",
+    "answer": "先重画改变后的等效电路，再由闭合电路欧姆定律和能量守恒求解。",
+    "thinking": "近似题改变约束或过程结构，不只替换数值；必须重新判断是否为纯电阻、稳态以及是否满足功率匹配条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "closed_circuit_model",
+    "variant": "motor_stall",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“微型电动机堵转与运转”原题展示电流、端电压、功率或暂态变化。",
+    "params": {
+      "emf": {
+        "label": "电动势",
+        "value": 6,
+        "min": 2,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "load": {
+        "label": "外电阻",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时13+14：闭合电路欧姆定律",
+    "modelId": "closed-circuit",
+    "modelName": "闭合电路欧姆定律",
+    "familyId": "closed-motor",
+    "familyName": "motor",
+    "role": "母题",
+    "difficulty": 3,
+    "variantLevel": "L2",
+    "skills": [
+      "等效电路",
+      "功率与能量复核"
+    ],
+    "prerequisites": [
+      "电流与电阻",
+      "串并联电路"
+    ]
+  },
+  "images": [
+    {
+      "src": "assets/problem-images/autumn-lesson13-14/course-03.webp",
+      "alt": "微型电动机堵转与运转原题印刷配图"
+    }
+  ]
+}

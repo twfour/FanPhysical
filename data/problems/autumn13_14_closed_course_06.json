@@ -1,0 +1,111 @@
+{
+  "id": "autumn13_14_closed_course_06",
+  "chapter": "秋季课时13+14：闭合电路欧姆定律",
+  "title": "课6-电动自行车能量与续航",
+  "type": "single-choice",
+  "question": "电动自行车电源标称 36 V、12 A·h，工作端电压 30 V、输出功率 180 W；电动机效率 80%，阻力 288 N。判断正确的是（　）。",
+  "options": [
+    "A. 电源内阻为 \\(1\\,\\Omega\\)，额定电流为 5 A",
+    "B. 电动机内阻为 \\(5\\,\\Omega\\)",
+    "C. 最长匀速时间为 2.4 h",
+    "D. 最远匀速距离为 3600 m"
+  ],
+  "answer": "D",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "先由电源输出功率求电流，再分别计算电源内阻、电机机械功率、续航时间和速度。",
+    "sharedFormula": "\\[I=P/U=6\\,\\mathrm A,\\quad r_s=(36-30)/6=1\\,\\Omega,\\quad P_m=0.8\\times180=144\\,\\mathrm W\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "shared-solution"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与等效模型",
+      "content": "先由电源输出功率求电流，再分别计算电源内阻、电机机械功率、续航时间和速度。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[I=P/U=6\\,\\mathrm A,\\quad r_s=(36-30)/6=1\\,\\Omega,\\quad P_m=0.8\\times180=144\\,\\mathrm W\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "额定电流为 6 A，故 A 错；电机损耗 36 W，对应线圈电阻 \\(36/6^2=1\\,\\Omega\\)，B 错。最长时间 \\(12/6=2\\,\\mathrm h\\)，C 错。匀速时 \\(Fv=144\\)，得 \\(v=0.5\\,\\mathrm{m/s}\\)，两小时路程 \\(0.5\\times7200=3600\\,\\mathrm m\\)，D 正确。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 错误。\n\nB 错误。\n\nC 错误。\n\nD 正确。"
+    },
+    {
+      "stepId": 5,
+      "title": "结论与复核",
+      "content": "答案为 **D**。复核题型、方向、单位、极限状态与原题所问均一致。"
+    }
+  ],
+  "knowledge": [
+    "闭合电路欧姆定律",
+    "电动自行车能量与续航"
+  ],
+  "practice": {
+    "title": "进阶近似题：电动自行车能量与续航的结构迁移",
+    "question": "保持“电动自行车能量与续航”的核心考点，改变电源内阻、连接方式或工作状态，重新求工作点、功率或电表示数，并说明变化方向。",
+    "answer": "先重画改变后的等效电路，再由闭合电路欧姆定律和能量守恒求解。",
+    "thinking": "近似题改变约束或过程结构，不只替换数值；必须重新判断是否为纯电阻、稳态以及是否满足功率匹配条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "closed_circuit_model",
+    "variant": "ebike_range",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“电动自行车能量与续航”原题展示电流、端电压、功率或暂态变化。",
+    "params": {
+      "emf": {
+        "label": "电动势",
+        "value": 6,
+        "min": 2,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "load": {
+        "label": "外电阻",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时13+14：闭合电路欧姆定律",
+    "modelId": "closed-circuit",
+    "modelName": "闭合电路欧姆定律",
+    "familyId": "closed-motor",
+    "familyName": "motor",
+    "role": "母题",
+    "difficulty": 3,
+    "variantLevel": "L2",
+    "skills": [
+      "等效电路",
+      "功率与能量复核"
+    ],
+    "prerequisites": [
+      "电流与电阻",
+      "串并联电路"
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "autumn13_14_closed_hw_09",
+  "chapter": "秋季课时13+14：闭合电路欧姆定律",
+  "title": "多9-灯泡亮度故障判断",
+  "type": "multiple-choice",
+  "question": "图中灯泡 A、B 原来均发光。某电阻故障后 A 比原来更亮，可能的故障是（多选）。",
+  "options": [
+    "A. R1 短路",
+    "B. R2 断路",
+    "C. R3 短路",
+    "D. R4 断路"
+  ],
+  "answer": "BC",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "按故障后等效电路逐项判断 A 灯支路电压和总电路是否仍闭合。",
+    "sharedFormula": "\\[P_A=\\frac{U_A^2}{R_A}\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "independent-statements"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与等效模型",
+      "content": "按故障后等效电路逐项判断 A 灯支路电压和总电路是否仍闭合。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[P_A=\\frac{U_A^2}{R_A}\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "R1 短路会把负载两端近似短接，灯泡熄灭；R4 断路使全电路断开。R2 断路使 A 所在上半段等效电阻增大、分压增大，A 可变亮；R3 短路使下半段被旁路，A 所在部分获得更大电压，也可变亮。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 不可能。\n\nB 可能。\n\nC 可能。\n\nD 不可能。"
+    },
+    {
+      "stepId": 5,
+      "title": "结论与复核",
+      "content": "答案为 **BC**。复核题型、方向、单位、极限状态与原题所问均一致。"
+    }
+  ],
+  "knowledge": [
+    "闭合电路欧姆定律",
+    "灯泡亮度故障判断"
+  ],
+  "practice": {
+    "title": "进阶近似题：灯泡亮度故障判断的结构迁移",
+    "question": "保持“灯泡亮度故障判断”的核心考点，改变电源内阻、连接方式或工作状态，重新求工作点、功率或电表示数，并说明变化方向。",
+    "answer": "先重画改变后的等效电路，再由闭合电路欧姆定律和能量守恒求解。",
+    "thinking": "近似题改变约束或过程结构，不只替换数值；必须重新判断是否为纯电阻、稳态以及是否满足功率匹配条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "closed_circuit_model",
+    "variant": "lamp_fault",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“灯泡亮度故障判断”原题展示电流、端电压、功率或暂态变化。",
+    "params": {
+      "emf": {
+        "label": "电动势",
+        "value": 6,
+        "min": 2,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "load": {
+        "label": "外电阻",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时13+14：闭合电路欧姆定律",
+    "modelId": "closed-circuit",
+    "modelName": "闭合电路欧姆定律",
+    "familyId": "closed-fault-circuit",
+    "familyName": "fault-circuit",
+    "role": "条件变式",
+    "difficulty": 4,
+    "variantLevel": "L3",
+    "skills": [
+      "等效电路",
+      "功率与能量复核"
+    ],
+    "prerequisites": [
+      "电流与电阻",
+      "串并联电路"
+    ]
+  },
+  "images": [
+    {
+      "src": "assets/problem-images/autumn-lesson13-14/homework-09.webp",
+      "alt": "灯泡亮度故障判断原题印刷配图"
+    }
+  ]
+}

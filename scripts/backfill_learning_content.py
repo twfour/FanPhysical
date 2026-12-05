@@ -272,6 +272,17 @@ MODEL_PROFILES = {
 
 
 MODEL_PROFILES.update({
+    "closed-circuit": {
+        "first": "先标出电源电动势、内阻和外电路节点，再判断元件是否为纯电阻以及电容是否处于稳态",
+        "principle": r"\[I=\frac{E}{R+r},\qquad U=E-Ir,\qquad EI=UI+I^2r\]",
+        "misconception": "把非纯电阻元件直接套入 U²/P，或不区分优化对象便机械使用外阻等于内阻",
+        "invariant": "闭合回路满足能量守恒；路端电压由总电流和内阻压降决定，最大功率条件取决于真正可调的部分",
+        "reality": "电池供电、电动机驱动与电源管理",
+        "scene": "电动车、电池充电、电机、水泵和电子设备都要在端电压、内耗、输出功率和效率之间权衡。",
+        "mapping": "题目中的电动势和内阻对应电池开路电压与内部损耗，外阻或电机对应现实负载，电表与图线对应运行监测。",
+        "factors": ["真实电池参数会随温度和荷电状态变化。", "电机反电动势和负载转矩会随转速变化。"],
+        "resource": "work",
+    },
     "dc-circuit": {
         "first": "先按节点重画等效电路，标出各支路电流，再判断串联、并联和电表量程条件",
         "principle": r"\[I=neSv,\qquad R=\rho\frac LS,\qquad U=IR\]",

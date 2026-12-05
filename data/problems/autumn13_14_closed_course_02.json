@@ -1,0 +1,117 @@
+{
+  "id": "autumn13_14_closed_course_02",
+  "chapter": "秋季课时13+14：闭合电路欧姆定律",
+  "title": "课2-非线性电阻重新连接",
+  "type": "single-choice",
+  "question": "半导体电阻器 D 与两个标准电阻并联接在恒压电源上时，三者功率均为 P；改接为 D 与 R2 并联后再与 R1 串联。判断功率关系。",
+  "options": [
+    "A. \\(P_2=P/4\\)",
+    "B. \\(P_D=P/4\\)",
+    "C. \\(P_D=P_2\\)",
+    "D. \\(P_1<4P_2\\)"
+  ],
+  "answer": "D",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "原并联状态给出 \\(R_1=R_2=U/I\\)。改接后设并联部分电压为 x，利用图线斜率随电压增大而增大的性质确定 \\(U/3<x<U/2\\)。",
+    "sharedFormula": "\\[P_1=\\frac{(U-x)^2}{R},\\quad P_2=\\frac{x^2}{R},\\quad P_D=xI_D(x)\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "shared-solution"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与等效模型",
+      "content": "原并联状态给出 \\(R_1=R_2=U/I\\)。改接后设并联部分电压为 x，利用图线斜率随电压增大而增大的性质确定 \\(U/3<x<U/2\\)。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[P_1=\\frac{(U-x)^2}{R},\\quad P_2=\\frac{x^2}{R},\\quad P_D=xI_D(x)\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "半导体曲线向上弯，故在 \\(0<x<U\\) 时 \\(I_D(x)<x/R\\)，从而 \\(P_D<P_2\\)。节点电流关系使解满足 \\(U/3<x<U/2\\)。由 \\(U-x<2x\\) 得 \\(P_1=(U-x)^2/R<4x^2/R=4P_2\\)。其余三个等式均不成立。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 错误：x 小于 U/2，故 P2 小于 P/4。\n\nB 错误。\n\nC 错误：PD 小于 P2。\n\nD 正确。"
+    },
+    {
+      "stepId": 5,
+      "title": "结论与复核",
+      "content": "答案为 **D**。复核题型、方向、单位、极限状态与原题所问均一致。"
+    }
+  ],
+  "knowledge": [
+    "闭合电路欧姆定律",
+    "非线性电阻重新连接"
+  ],
+  "practice": {
+    "title": "进阶近似题：非线性电阻重新连接的结构迁移",
+    "question": "保持“非线性电阻重新连接”的核心考点，改变电源内阻、连接方式或工作状态，重新求工作点、功率或电表示数，并说明变化方向。",
+    "answer": "先重画改变后的等效电路，再由闭合电路欧姆定律和能量守恒求解。",
+    "thinking": "近似题改变约束或过程结构，不只替换数值；必须重新判断是否为纯电阻、稳态以及是否满足功率匹配条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "closed_circuit_model",
+    "variant": "nonlinear_reconnect",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“非线性电阻重新连接”原题展示电流、端电压、功率或暂态变化。",
+    "params": {
+      "emf": {
+        "label": "电动势",
+        "value": 6,
+        "min": 2,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "load": {
+        "label": "外电阻",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时13+14：闭合电路欧姆定律",
+    "modelId": "closed-circuit",
+    "modelName": "闭合电路欧姆定律",
+    "familyId": "closed-nonlinear",
+    "familyName": "nonlinear",
+    "role": "母题",
+    "difficulty": 3,
+    "variantLevel": "L2",
+    "skills": [
+      "等效电路",
+      "功率与能量复核"
+    ],
+    "prerequisites": [
+      "电流与电阻",
+      "串并联电路"
+    ]
+  },
+  "images": [
+    {
+      "src": "assets/problem-images/autumn-lesson13-14/course-02.webp",
+      "alt": "非线性电阻重新连接原题印刷配图"
+    }
+  ]
+}

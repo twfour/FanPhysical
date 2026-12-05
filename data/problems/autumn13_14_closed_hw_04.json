@@ -1,0 +1,117 @@
+{
+  "id": "autumn13_14_closed_hw_04",
+  "chapter": "秋季课时13+14：闭合电路欧姆定律",
+  "title": "多4-机器狗电池参数",
+  "type": "multiple-choice",
+  "question": "机器狗电池标称 9000 mA·h、199.8 W·h，充电限制电压 25.2 V，最大充电功率 151.2 W。判断正确的是（多选）。",
+  "options": [
+    "A. 最大充电电流为 6 A",
+    "B. 电池电动势约为 22.2 V",
+    "C. 以 2 A 工作最多约 4.5 h",
+    "D. 充满需能量约 \\(7.19\\times10^4\\,\\mathrm J\\)"
+  ],
+  "answer": "ABC",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "容量给电荷量，W·h 给能量；二者之比给平均电压。",
+    "sharedFormula": "\\[I_{max}=151.2/25.2=6\\,\\mathrm A,\\quad E=199.8/9=22.2\\,\\mathrm V\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "independent-statements"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与等效模型",
+      "content": "容量给电荷量，W·h 给能量；二者之比给平均电压。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[I_{max}=151.2/25.2=6\\,\\mathrm A,\\quad E=199.8/9=22.2\\,\\mathrm V\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "2 A 下理想时长为 9/2=4.5 h。199.8 W·h 换算为焦耳应乘 3600，得 \\(7.19\\times10^5\\,\\mathrm J\\)，不是 \\(10^4\\,\\mathrm J\\)。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 正确。\n\nB 正确。\n\nC 正确。\n\nD 错误。"
+    },
+    {
+      "stepId": 5,
+      "title": "结论与复核",
+      "content": "答案为 **ABC**。复核题型、方向、单位、极限状态与原题所问均一致。"
+    }
+  ],
+  "knowledge": [
+    "闭合电路欧姆定律",
+    "机器狗电池参数"
+  ],
+  "practice": {
+    "title": "进阶近似题：机器狗电池参数的结构迁移",
+    "question": "保持“机器狗电池参数”的核心考点，改变电源内阻、连接方式或工作状态，重新求工作点、功率或电表示数，并说明变化方向。",
+    "answer": "先重画改变后的等效电路，再由闭合电路欧姆定律和能量守恒求解。",
+    "thinking": "近似题改变约束或过程结构，不只替换数值；必须重新判断是否为纯电阻、稳态以及是否满足功率匹配条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "closed_circuit_model",
+    "variant": "robot_battery",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“机器狗电池参数”原题展示电流、端电压、功率或暂态变化。",
+    "params": {
+      "emf": {
+        "label": "电动势",
+        "value": 6,
+        "min": 2,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "load": {
+        "label": "外电阻",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时13+14：闭合电路欧姆定律",
+    "modelId": "closed-circuit",
+    "modelName": "闭合电路欧姆定律",
+    "familyId": "closed-battery",
+    "familyName": "battery",
+    "role": "条件变式",
+    "difficulty": 4,
+    "variantLevel": "L3",
+    "skills": [
+      "等效电路",
+      "功率与能量复核"
+    ],
+    "prerequisites": [
+      "电流与电阻",
+      "串并联电路"
+    ]
+  },
+  "images": [
+    {
+      "src": "assets/problem-images/autumn-lesson13-14/homework-04.webp",
+      "alt": "机器狗电池参数原题印刷配图"
+    }
+  ]
+}

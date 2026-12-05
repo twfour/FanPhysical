@@ -1,0 +1,111 @@
+{
+  "id": "autumn13_14_closed_hw_01",
+  "chapter": "秋季课时13+14：闭合电路欧姆定律",
+  "title": "多1-电源电动势的物理意义",
+  "type": "multiple-choice",
+  "question": "关于电源电动势的说法正确的是（多选）。",
+  "options": [
+    "A. 电源把其他形式能转化为电能",
+    "B. 电源内部正电荷由低电势处移向高电势处",
+    "C. 电动势反映非静电力做功本领",
+    "D. 同一电源接入不同电路时电动势随之改变"
+  ],
+  "answer": "ABC",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "电动势是电源本身的能量转化特性，与外电路工作状态不同。",
+    "sharedFormula": "\\[E=\\frac{W_{非静电力}}q\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "independent-statements"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与等效模型",
+      "content": "电动势是电源本身的能量转化特性，与外电路工作状态不同。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[E=\\frac{W_{非静电力}}q\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "电源内部非静电力克服静电力，把正电荷从低电势处移向高电势处并把其他能转化为电能。理想化条件下同一电源的电动势不因外电路改变。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 正确。\n\nB 正确。\n\nC 正确。\n\nD 错误。"
+    },
+    {
+      "stepId": 5,
+      "title": "结论与复核",
+      "content": "答案为 **ABC**。复核题型、方向、单位、极限状态与原题所问均一致。"
+    }
+  ],
+  "knowledge": [
+    "闭合电路欧姆定律",
+    "电源电动势的物理意义"
+  ],
+  "practice": {
+    "title": "进阶近似题：电源电动势的物理意义的结构迁移",
+    "question": "保持“电源电动势的物理意义”的核心考点，改变电源内阻、连接方式或工作状态，重新求工作点、功率或电表示数，并说明变化方向。",
+    "answer": "先重画改变后的等效电路，再由闭合电路欧姆定律和能量守恒求解。",
+    "thinking": "近似题改变约束或过程结构，不只替换数值；必须重新判断是否为纯电阻、稳态以及是否满足功率匹配条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "closed_circuit_model",
+    "variant": "emf_definition",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“电源电动势的物理意义”原题展示电流、端电压、功率或暂态变化。",
+    "params": {
+      "emf": {
+        "label": "电动势",
+        "value": 6,
+        "min": 2,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "load": {
+        "label": "外电阻",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时13+14：闭合电路欧姆定律",
+    "modelId": "closed-circuit",
+    "modelName": "闭合电路欧姆定律",
+    "familyId": "closed-emf",
+    "familyName": "emf",
+    "role": "条件变式",
+    "difficulty": 4,
+    "variantLevel": "L3",
+    "skills": [
+      "等效电路",
+      "功率与能量复核"
+    ],
+    "prerequisites": [
+      "电流与电阻",
+      "串并联电路"
+    ]
+  }
+}

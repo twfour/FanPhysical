@@ -1,0 +1,117 @@
+{
+  "id": "autumn13_14_closed_course_09",
+  "chapter": "秋季课时13+14：闭合电路欧姆定律",
+  "title": "课9-滑变电路电表示数变化量",
+  "type": "multiple-choice",
+  "question": "图示含内阻电源、定值电阻 R 和滑动变阻器。滑片向下使接入电阻减小，比较电流表和三个电压表示数的变化。",
+  "options": [
+    "A. 电流表 A 示数增大",
+    "B. V2 示数增大",
+    "C. \\(\\Delta U_2/\\Delta I=r\\)",
+    "D. \\(\\Delta U_3>\\Delta U_1\\)"
+  ],
+  "answer": "ACD",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "先辨认 V1 测内阻压降对应变化、V2 测路端电压、V3 测滑变支路电压，再用闭合电路电压关系比较变化量。",
+    "sharedFormula": "\\[E=U_2+Ir,\\qquad |\\Delta U_2|=r|\\Delta I|\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "independent-statements"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与等效模型",
+      "content": "先辨认 V1 测内阻压降对应变化、V2 测路端电压、V3 测滑变支路电压，再用闭合电路电压关系比较变化量。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[E=U_2+Ir,\\qquad |\\Delta U_2|=r|\\Delta I|\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "滑动变阻器减小使外电阻减小、总电流增大，A 正确；路端电压减小，B 错。由 \\(U_2=E-Ir\\) 得变化量比值为 r，C 正确。V3 还包含定值电阻分压重新分配造成的变化，其变化量大于仅对应一段分压的 V1，D 正确。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 正确。\n\nB 错误。\n\nC 正确。\n\nD 正确。"
+    },
+    {
+      "stepId": 5,
+      "title": "结论与复核",
+      "content": "答案为 **ACD**。复核题型、方向、单位、极限状态与原题所问均一致。"
+    }
+  ],
+  "knowledge": [
+    "闭合电路欧姆定律",
+    "滑变电路电表示数变化量"
+  ],
+  "practice": {
+    "title": "进阶近似题：滑变电路电表示数变化量的结构迁移",
+    "question": "保持“滑变电路电表示数变化量”的核心考点，改变电源内阻、连接方式或工作状态，重新求工作点、功率或电表示数，并说明变化方向。",
+    "answer": "先重画改变后的等效电路，再由闭合电路欧姆定律和能量守恒求解。",
+    "thinking": "近似题改变约束或过程结构，不只替换数值；必须重新判断是否为纯电阻、稳态以及是否满足功率匹配条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "closed_circuit_model",
+    "variant": "meter_change",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“滑变电路电表示数变化量”原题展示电流、端电压、功率或暂态变化。",
+    "params": {
+      "emf": {
+        "label": "电动势",
+        "value": 6,
+        "min": 2,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "load": {
+        "label": "外电阻",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时13+14：闭合电路欧姆定律",
+    "modelId": "closed-circuit",
+    "modelName": "闭合电路欧姆定律",
+    "familyId": "closed-dynamic-circuit",
+    "familyName": "dynamic-circuit",
+    "role": "母题",
+    "difficulty": 3,
+    "variantLevel": "L2",
+    "skills": [
+      "等效电路",
+      "功率与能量复核"
+    ],
+    "prerequisites": [
+      "电流与电阻",
+      "串并联电路"
+    ]
+  },
+  "images": [
+    {
+      "src": "assets/problem-images/autumn-lesson13-14/course-09.webp",
+      "alt": "滑变电路电表示数变化量原题印刷配图"
+    }
+  ]
+}

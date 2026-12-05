@@ -1,0 +1,117 @@
+{
+  "id": "autumn13_14_closed_course_08",
+  "chapter": "秋季课时13+14：闭合电路欧姆定律",
+  "title": "课8-含内阻并联滑变电路",
+  "type": "multiple-choice",
+  "question": "含内阻电源接 R1 串联、R2 与滑动变阻器 R0 并联的电路。R0 滑片向上，等效阻值增大。判断正确的是（多选）。",
+  "options": [
+    "A. R1 两端电压增大",
+    "B. 电压表与电流表示数都增大",
+    "C. 电压表示数增大，电流表示数减小",
+    "D. 流过 R0 的电流减小"
+  ],
+  "answer": "BD",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "R0 增大使并联部分等效电阻增大、干路电流减小，但并联部分分得的电压增大。",
+    "sharedFormula": "\\[R_p=R_2\\parallel R_0,\\quad I=\\frac E{r+R_1+R_p},\\quad U_p=IR_p\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "independent-statements"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与等效模型",
+      "content": "R0 增大使并联部分等效电阻增大、干路电流减小，但并联部分分得的电压增大。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[R_p=R_2\\parallel R_0,\\quad I=\\frac E{r+R_1+R_p},\\quad U_p=IR_p\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "干路电流减小，所以 R1 电压减小；内阻压降减小使路端电压及并联部分电压升高，R2 支路电流增大，电流表增大。R0 增幅超过其端电压增幅，故自身支路电流减小。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 错误。\n\nB 正确。\n\nC 错误。\n\nD 正确。"
+    },
+    {
+      "stepId": 5,
+      "title": "结论与复核",
+      "content": "答案为 **BD**。复核题型、方向、单位、极限状态与原题所问均一致。"
+    }
+  ],
+  "knowledge": [
+    "闭合电路欧姆定律",
+    "含内阻并联滑变电路"
+  ],
+  "practice": {
+    "title": "进阶近似题：含内阻并联滑变电路的结构迁移",
+    "question": "保持“含内阻并联滑变电路”的核心考点，改变电源内阻、连接方式或工作状态，重新求工作点、功率或电表示数，并说明变化方向。",
+    "answer": "先重画改变后的等效电路，再由闭合电路欧姆定律和能量守恒求解。",
+    "thinking": "近似题改变约束或过程结构，不只替换数值；必须重新判断是否为纯电阻、稳态以及是否满足功率匹配条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "closed_circuit_model",
+    "variant": "parallel_rheostat",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“含内阻并联滑变电路”原题展示电流、端电压、功率或暂态变化。",
+    "params": {
+      "emf": {
+        "label": "电动势",
+        "value": 6,
+        "min": 2,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "load": {
+        "label": "外电阻",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时13+14：闭合电路欧姆定律",
+    "modelId": "closed-circuit",
+    "modelName": "闭合电路欧姆定律",
+    "familyId": "closed-dynamic-circuit",
+    "familyName": "dynamic-circuit",
+    "role": "母题",
+    "difficulty": 3,
+    "variantLevel": "L2",
+    "skills": [
+      "等效电路",
+      "功率与能量复核"
+    ],
+    "prerequisites": [
+      "电流与电阻",
+      "串并联电路"
+    ]
+  },
+  "images": [
+    {
+      "src": "assets/problem-images/autumn-lesson13-14/course-08.webp",
+      "alt": "含内阻并联滑变电路原题印刷配图"
+    }
+  ]
+}

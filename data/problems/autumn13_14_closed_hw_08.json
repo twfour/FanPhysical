@@ -1,0 +1,117 @@
+{
+  "id": "autumn13_14_closed_hw_08",
+  "chapter": "秋季课时13+14：闭合电路欧姆定律",
+  "title": "多8-电动机与滑变图线",
+  "type": "single-choice",
+  "question": "电动机 M 与滑动变阻器串联，图线给出两电压表示数随电流变化；I<0.2 A 时电动机不转。判断错误的是（　）。",
+  "options": [
+    "A. 电源电动势为 3.6 V",
+    "B. 变阻器滑片向右时 V2 逐渐减小",
+    "C. 此过程中电动机输入功率减小",
+    "D. 变阻器最大阻值为 \\(30\\,\\Omega\\)"
+  ],
+  "answer": "C",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "V2 是电源路端电压直线，V1 是电动机端电压；两者之差为滑变电压。",
+    "sharedFormula": "\\[U_2=E-Ir,\\quad R=\\frac{U_2-U_1}{I},\\quad P_M=IU_1\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "shared-solution"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与等效模型",
+      "content": "V2 是电源路端电压直线，V1 是电动机端电压；两者之差为滑变电压。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[U_2=E-Ir,\\quad R=\\frac{U_2-U_1}{I},\\quad P_M=IU_1\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "纵截距给 E=3.6 V。滑片向右使电流增大，路端电压 U2 减小。I=0.1 A 时 \\(R=(3.4-0.4)/0.1=30\\,\\Omega\\)。从图中工作点看，I 与 U1 同时增加，电动机输入功率增加，所以 C 的“减小”错误。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 正确。\n\nB 正确。\n\nC 错误，为本题答案。\n\nD 正确。"
+    },
+    {
+      "stepId": 5,
+      "title": "结论与复核",
+      "content": "答案为 **C**。复核题型、方向、单位、极限状态与原题所问均一致。"
+    }
+  ],
+  "knowledge": [
+    "闭合电路欧姆定律",
+    "电动机与滑变图线"
+  ],
+  "practice": {
+    "title": "进阶近似题：电动机与滑变图线的结构迁移",
+    "question": "保持“电动机与滑变图线”的核心考点，改变电源内阻、连接方式或工作状态，重新求工作点、功率或电表示数，并说明变化方向。",
+    "answer": "先重画改变后的等效电路，再由闭合电路欧姆定律和能量守恒求解。",
+    "thinking": "近似题改变约束或过程结构，不只替换数值；必须重新判断是否为纯电阻、稳态以及是否满足功率匹配条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "closed_circuit_model",
+    "variant": "motor_voltage_graph",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“电动机与滑变图线”原题展示电流、端电压、功率或暂态变化。",
+    "params": {
+      "emf": {
+        "label": "电动势",
+        "value": 6,
+        "min": 2,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "load": {
+        "label": "外电阻",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时13+14：闭合电路欧姆定律",
+    "modelId": "closed-circuit",
+    "modelName": "闭合电路欧姆定律",
+    "familyId": "closed-motor",
+    "familyName": "motor",
+    "role": "条件变式",
+    "difficulty": 4,
+    "variantLevel": "L3",
+    "skills": [
+      "等效电路",
+      "功率与能量复核"
+    ],
+    "prerequisites": [
+      "电流与电阻",
+      "串并联电路"
+    ]
+  },
+  "images": [
+    {
+      "src": "assets/problem-images/autumn-lesson13-14/homework-08.webp",
+      "alt": "电动机与滑变图线原题印刷配图"
+    }
+  ]
+}

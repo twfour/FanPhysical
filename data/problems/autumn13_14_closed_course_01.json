@@ -1,0 +1,117 @@
+{
+  "id": "autumn13_14_closed_course_01",
+  "chapter": "秋季课时13+14：闭合电路欧姆定律",
+  "title": "课1-相同灯泡的串并联功率",
+  "type": "multiple-choice",
+  "question": "四个相同灯泡分别接成甲、乙两种电路，灯泡均正常发光且两电路总功率相等。比较电源电压与串联电阻，正确的是（多选）。",
+  "options": [
+    "A. \\(U_{甲}>2U_{乙}\\)",
+    "B. \\(U_{甲}=2U_{乙}\\)",
+    "C. \\(R_{甲}=4R_{乙}\\)",
+    "D. \\(R_{甲}=2R_{乙}\\)"
+  ],
+  "answer": "BC",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "正常发光说明每只灯泡的端电压、功率和电流相同。两电路各有两灯，因此附加电阻消耗的功率也相同。",
+    "sharedFormula": "\\[I_{甲}=I_L,\\quad I_{乙}=2I_L,\\quad I_L^2R_{甲}=(2I_L)^2R_{乙}\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "independent-statements"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与等效模型",
+      "content": "正常发光说明每只灯泡的端电压、功率和电流相同。两电路各有两灯，因此附加电阻消耗的功率也相同。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[I_{甲}=I_L,\\quad I_{乙}=2I_L,\\quad I_L^2R_{甲}=(2I_L)^2R_{乙}\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "由附加电阻功率相等得 \\(R_{甲}=4R_{乙}\\)。于是 \\(U_{R甲}=I_LR_{甲}=2(2I_LR_{乙})=2U_{R乙}\\)。甲中两灯串联，乙中两灯并联，所以 \\(U_{甲}=2U_L+U_{R甲}=2(U_L+U_{R乙})=2U_{乙}\\)。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 错误：应严格等于两倍。\n\nB 正确。\n\nC 正确。\n\nD 错误。"
+    },
+    {
+      "stepId": 5,
+      "title": "结论与复核",
+      "content": "答案为 **BC**。复核题型、方向、单位、极限状态与原题所问均一致。"
+    }
+  ],
+  "knowledge": [
+    "闭合电路欧姆定律",
+    "相同灯泡的串并联功率"
+  ],
+  "practice": {
+    "title": "进阶近似题：相同灯泡的串并联功率的结构迁移",
+    "question": "保持“相同灯泡的串并联功率”的核心考点，改变电源内阻、连接方式或工作状态，重新求工作点、功率或电表示数，并说明变化方向。",
+    "answer": "先重画改变后的等效电路，再由闭合电路欧姆定律和能量守恒求解。",
+    "thinking": "近似题改变约束或过程结构，不只替换数值；必须重新判断是否为纯电阻、稳态以及是否满足功率匹配条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "closed_circuit_model",
+    "variant": "lamp_power",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“相同灯泡的串并联功率”原题展示电流、端电压、功率或暂态变化。",
+    "params": {
+      "emf": {
+        "label": "电动势",
+        "value": 6,
+        "min": 2,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "load": {
+        "label": "外电阻",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时13+14：闭合电路欧姆定律",
+    "modelId": "closed-circuit",
+    "modelName": "闭合电路欧姆定律",
+    "familyId": "closed-series-parallel",
+    "familyName": "series-parallel",
+    "role": "母题",
+    "difficulty": 3,
+    "variantLevel": "L2",
+    "skills": [
+      "等效电路",
+      "功率与能量复核"
+    ],
+    "prerequisites": [
+      "电流与电阻",
+      "串并联电路"
+    ]
+  },
+  "images": [
+    {
+      "src": "assets/problem-images/autumn-lesson13-14/course-01.webp",
+      "alt": "相同灯泡的串并联功率原题印刷配图"
+    }
+  ]
+}

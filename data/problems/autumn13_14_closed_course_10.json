@@ -1,0 +1,117 @@
+{
+  "id": "autumn13_14_closed_course_10",
+  "chapter": "秋季课时13+14：闭合电路欧姆定律",
+  "title": "课10-光敏电阻与电容微粒",
+  "type": "multiple-choice",
+  "question": "含内阻电源、光敏电阻 R1、R0、R2、R3 和电容器。稳态时带电微粒静止。判断调光、调滑片或断开开关后的现象。",
+  "options": [
+    "A. 增强光照时 R0 功率增大且 R3 中电流向上",
+    "B. P2 上移时电源功率增大且 R3 中电流向上",
+    "C. P1 下移时电压表变大且微粒向下",
+    "D. 断开 S 后微粒向下"
+  ],
+  "answer": "D",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "稳态时电容支路无电流，先分析主回路；参数变化后再判断电容器充放电方向和粒子受力。",
+    "sharedFormula": "\\[I=\\frac E{r+R_0+R_1+R_2},\\qquad U_C=IR_2\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "independent-statements"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与等效模型",
+      "content": "稳态时电容支路无电流，先分析主回路；参数变化后再判断电容器充放电方向和粒子受力。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[I=\\frac E{r+R_0+R_1+R_2},\\qquad U_C=IR_2\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "增强光照使 R1 减小、I 与 UC 增大，R0 功率增大，但电容充电时 R3 中常规电流向下，A 错。稳态下调 R3 不改变主回路和 UC，B 错。P1 下移使 R2 增大，路端电压和 UC 均增大；原静止粒子受增强的电场力后不会按 C 所述向下。断开 S 后电容经电阻网络放电，场强减弱，原用于平衡重力的电场力减小，微粒向下，D 正确。 原卷将本题标为多选题，但逐项复核后只有 D 成立，属于多选栏中的单一正确项例外。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 错误。\n\nB 错误。\n\nC 错误。\n\nD 正确。"
+    },
+    {
+      "stepId": 5,
+      "title": "结论与复核",
+      "content": "答案为 **D**。复核题型、方向、单位、极限状态与原题所问均一致。"
+    }
+  ],
+  "knowledge": [
+    "闭合电路欧姆定律",
+    "光敏电阻与电容微粒"
+  ],
+  "practice": {
+    "title": "进阶近似题：光敏电阻与电容微粒的结构迁移",
+    "question": "保持“光敏电阻与电容微粒”的核心考点，改变电源内阻、连接方式或工作状态，重新求工作点、功率或电表示数，并说明变化方向。",
+    "answer": "先重画改变后的等效电路，再由闭合电路欧姆定律和能量守恒求解。",
+    "thinking": "近似题改变约束或过程结构，不只替换数值；必须重新判断是否为纯电阻、稳态以及是否满足功率匹配条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "closed_circuit_model",
+    "variant": "photo_capacitor",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“光敏电阻与电容微粒”原题展示电流、端电压、功率或暂态变化。",
+    "params": {
+      "emf": {
+        "label": "电动势",
+        "value": 6,
+        "min": 2,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "load": {
+        "label": "外电阻",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时13+14：闭合电路欧姆定律",
+    "modelId": "closed-circuit",
+    "modelName": "闭合电路欧姆定律",
+    "familyId": "closed-capacitor-circuit",
+    "familyName": "capacitor-circuit",
+    "role": "母题",
+    "difficulty": 3,
+    "variantLevel": "L2",
+    "skills": [
+      "等效电路",
+      "功率与能量复核"
+    ],
+    "prerequisites": [
+      "电流与电阻",
+      "串并联电路"
+    ]
+  },
+  "images": [
+    {
+      "src": "assets/problem-images/autumn-lesson13-14/course-10.webp",
+      "alt": "光敏电阻与电容微粒原题印刷配图"
+    }
+  ]
+}

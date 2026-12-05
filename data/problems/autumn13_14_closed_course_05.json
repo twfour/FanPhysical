@@ -1,0 +1,118 @@
+{
+  "id": "autumn13_14_closed_course_05",
+  "chapter": "秋季课时13+14：闭合电路欧姆定律",
+  "title": "课5-电源与灯泡图线工作点",
+  "type": "multiple-choice",
+  "question": "直线 A 为电源的 U-I 图线，曲线 B 为小灯泡 U-I 图线，交点为 \\(I=2\\,\\mathrm A,U=3\\,\\mathrm V\\)。判断正确的是（多选）。",
+  "options": [
+    "A. 电源内阻约 \\(0.67\\,\\Omega\\)",
+    "B. 电源总功率为 8 W",
+    "C. 电源输出功率为 2 W",
+    "D. 电源效率为 75%",
+    "E. 灯泡接同为 4 V、内阻更小的电源时，电源效率更高"
+  ],
+  "answer": "ABDE",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "电源图线满足 \\(U=E-Ir\\)，与负载图线交点就是实际工作点。",
+    "sharedFormula": "\\[E=4\\,\\mathrm V,\\quad r=\\frac{4-0}{6}=\\frac23\\,\\Omega,\\quad P_E=EI,\\quad P_{出}=UI,\\quad \\eta=U/E\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "independent-statements"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与等效模型",
+      "content": "电源图线满足 \\(U=E-Ir\\)，与负载图线交点就是实际工作点。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[E=4\\,\\mathrm V,\\quad r=\\frac{4-0}{6}=\\frac23\\,\\Omega,\\quad P_E=EI,\\quad P_{出}=UI,\\quad \\eta=U/E\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "工作点处总功率 8 W、输出功率 6 W、效率 75%。同电动势而内阻更小时，工作点端电压升高、内耗占比降低，效率提高。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 正确。\n\nB 正确。\n\nC 错误：输出功率为 6 W。\n\nD 正确。\n\nE 正确。"
+    },
+    {
+      "stepId": 5,
+      "title": "结论与复核",
+      "content": "答案为 **ABDE**。复核题型、方向、单位、极限状态与原题所问均一致。"
+    }
+  ],
+  "knowledge": [
+    "闭合电路欧姆定律",
+    "电源与灯泡图线工作点"
+  ],
+  "practice": {
+    "title": "进阶近似题：电源与灯泡图线工作点的结构迁移",
+    "question": "保持“电源与灯泡图线工作点”的核心考点，改变电源内阻、连接方式或工作状态，重新求工作点、功率或电表示数，并说明变化方向。",
+    "answer": "先重画改变后的等效电路，再由闭合电路欧姆定律和能量守恒求解。",
+    "thinking": "近似题改变约束或过程结构，不只替换数值；必须重新判断是否为纯电阻、稳态以及是否满足功率匹配条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "closed_circuit_model",
+    "variant": "source_lamp_graph",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“电源与灯泡图线工作点”原题展示电流、端电压、功率或暂态变化。",
+    "params": {
+      "emf": {
+        "label": "电动势",
+        "value": 6,
+        "min": 2,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "load": {
+        "label": "外电阻",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时13+14：闭合电路欧姆定律",
+    "modelId": "closed-circuit",
+    "modelName": "闭合电路欧姆定律",
+    "familyId": "closed-source-graph",
+    "familyName": "source-graph",
+    "role": "母题",
+    "difficulty": 3,
+    "variantLevel": "L2",
+    "skills": [
+      "等效电路",
+      "功率与能量复核"
+    ],
+    "prerequisites": [
+      "电流与电阻",
+      "串并联电路"
+    ]
+  },
+  "images": [
+    {
+      "src": "assets/problem-images/autumn-lesson13-14/course-05.webp",
+      "alt": "电源与灯泡图线工作点原题印刷配图"
+    }
+  ]
+}

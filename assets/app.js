@@ -46,7 +46,7 @@ var problemNoteCacheOrder = [];
 var problemNoteCacheLimit = 8;
 var adjacentPrefetchHandle = null;
 var adjacentPrefetchUsesIdleCallback = false;
-var runtimeAssetVersion = "20261111-electrostatics-capacitor-01";
+var runtimeAssetVersion = "20261205-closed-circuit-01";
 var canvasW = 1000;
 var canvasH = 500;
 var animRight = 570;
@@ -728,6 +728,7 @@ var problemRuntimeScriptMap = {
   electrostatics_capacitor_model: ["/fan/assets/scenes/electrostatics-capacitor.js"],
   electric_particle_model: ["/fan/assets/scenes/electric-particle.js"],
   circuit_model: ["/fan/assets/scenes/circuit-model.js"],
+  closed_circuit_model: ["/fan/assets/scenes/closed-circuit.js"],
   required_one_test_model: ["/fan/assets/scenes/required-one-test.js"],
   required_two_test_model: ["/fan/assets/scenes/required-two-test.js"]
 };

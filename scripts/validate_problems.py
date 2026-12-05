@@ -78,6 +78,7 @@ SUPPORTED_ANIMATION_TYPES = {
     "electrostatics_capacitor_model",
     "electric_particle_model",
     "circuit_model",
+    "closed_circuit_model",
     "projectile",
     "spring_balance",
     "force_diagram",

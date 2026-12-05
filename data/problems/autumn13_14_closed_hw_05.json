@@ -1,0 +1,117 @@
+{
+  "id": "autumn13_14_closed_hw_05",
+  "chapter": "秋季课时13+14：闭合电路欧姆定律",
+  "title": "多5-电源三种功率图像",
+  "type": "multiple-choice",
+  "question": "图中 a、b、c 分别表示电源总功率、内耗功率和输出功率随电流变化。判断正确的是（多选）。",
+  "options": [
+    "A. 电动势为 4 V",
+    "B. 内阻为 \\(1\\,\\Omega\\)",
+    "C. 最大输出功率为 \\(2.05\\,\\mathrm W\\)",
+    "D. b、c 交点与 a、b 交点横坐标之比 1:2，纵坐标之比 1:4"
+  ],
+  "answer": "BD",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "识别三条函数：总功率是直线，内耗是开口向上的抛物线，输出是开口向下的抛物线。",
+    "sharedFormula": "\\[P_E=EI,\\quad P_r=I^2r,\\quad P_R=EI-I^2r\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "independent-statements"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与等效模型",
+      "content": "识别三条函数：总功率是直线，内耗是开口向上的抛物线，输出是开口向下的抛物线。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[P_E=EI,\\quad P_r=I^2r,\\quad P_R=EI-I^2r\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "由 a 线在 I=3 A 时为 9 W 得 E=3 V；b 线同点为 9 W 得 r=1 Ω。最大输出功率 \\(E^2/(4r)=2.25\\,\\mathrm W\\)。b=c 时 I=E/(2r)=1.5 A，a=b 时 I=E/r=3 A；对应纵坐标 2.25 W 与 9 W，比例确为 1:4。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 错误。\n\nB 正确。\n\nC 错误。\n\nD 正确。"
+    },
+    {
+      "stepId": 5,
+      "title": "结论与复核",
+      "content": "答案为 **BD**。复核题型、方向、单位、极限状态与原题所问均一致。"
+    }
+  ],
+  "knowledge": [
+    "闭合电路欧姆定律",
+    "电源三种功率图像"
+  ],
+  "practice": {
+    "title": "进阶近似题：电源三种功率图像的结构迁移",
+    "question": "保持“电源三种功率图像”的核心考点，改变电源内阻、连接方式或工作状态，重新求工作点、功率或电表示数，并说明变化方向。",
+    "answer": "先重画改变后的等效电路，再由闭合电路欧姆定律和能量守恒求解。",
+    "thinking": "近似题改变约束或过程结构，不只替换数值；必须重新判断是否为纯电阻、稳态以及是否满足功率匹配条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "closed_circuit_model",
+    "variant": "three_power_graph",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“电源三种功率图像”原题展示电流、端电压、功率或暂态变化。",
+    "params": {
+      "emf": {
+        "label": "电动势",
+        "value": 6,
+        "min": 2,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "load": {
+        "label": "外电阻",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时13+14：闭合电路欧姆定律",
+    "modelId": "closed-circuit",
+    "modelName": "闭合电路欧姆定律",
+    "familyId": "closed-power-graph",
+    "familyName": "power-graph",
+    "role": "条件变式",
+    "difficulty": 4,
+    "variantLevel": "L3",
+    "skills": [
+      "等效电路",
+      "功率与能量复核"
+    ],
+    "prerequisites": [
+      "电流与电阻",
+      "串并联电路"
+    ]
+  },
+  "images": [
+    {
+      "src": "assets/problem-images/autumn-lesson13-14/homework-05.webp",
+      "alt": "电源三种功率图像原题印刷配图"
+    }
+  ]
+}

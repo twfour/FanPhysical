@@ -1,0 +1,117 @@
+{
+  "id": "autumn13_14_closed_hw_03",
+  "chapter": "秋季课时13+14：闭合电路欧姆定律",
+  "title": "多3-充电宝给手机充电",
+  "type": "multiple-choice",
+  "question": "充电宝等效为恒定输出电压 U、电流 I，手机电池内阻为 r，持续充电时间 t。判断能量关系。",
+  "options": [
+    "A. 充电宝输出电功为 \\(UIt\\)",
+    "B. 充电宝自身产生焦耳热 \\(I^2rt\\)",
+    "C. 手机电池产生焦耳热 \\(I^2rt\\)",
+    "D. 手机电池增加的化学能为 \\(UIt-I^2rt\\)"
+  ],
+  "answer": "ACD",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "明确 r 属于手机电池，不是充电宝内阻；手机端输入电能分为化学能和自身焦耳热。",
+    "sharedFormula": "\\[W_{入}=UIt,\\quad Q_{手机}=I^2rt,\\quad \\Delta E_{化}=UIt-I^2rt\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "independent-statements"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与等效模型",
+      "content": "明确 r 属于手机电池，不是充电宝内阻；手机端输入电能分为化学能和自身焦耳热。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[W_{入}=UIt,\\quad Q_{手机}=I^2rt,\\quad \\Delta E_{化}=UIt-I^2rt\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "由能量守恒直接得到 A、C、D；B 把手机内阻产生的热量错误归给充电宝。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 正确。\n\nB 错误。\n\nC 正确。\n\nD 正确。"
+    },
+    {
+      "stepId": 5,
+      "title": "结论与复核",
+      "content": "答案为 **ACD**。复核题型、方向、单位、极限状态与原题所问均一致。"
+    }
+  ],
+  "knowledge": [
+    "闭合电路欧姆定律",
+    "充电宝给手机充电"
+  ],
+  "practice": {
+    "title": "进阶近似题：充电宝给手机充电的结构迁移",
+    "question": "保持“充电宝给手机充电”的核心考点，改变电源内阻、连接方式或工作状态，重新求工作点、功率或电表示数，并说明变化方向。",
+    "answer": "先重画改变后的等效电路，再由闭合电路欧姆定律和能量守恒求解。",
+    "thinking": "近似题改变约束或过程结构，不只替换数值；必须重新判断是否为纯电阻、稳态以及是否满足功率匹配条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "closed_circuit_model",
+    "variant": "powerbank_phone",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“充电宝给手机充电”原题展示电流、端电压、功率或暂态变化。",
+    "params": {
+      "emf": {
+        "label": "电动势",
+        "value": 6,
+        "min": 2,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "load": {
+        "label": "外电阻",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时13+14：闭合电路欧姆定律",
+    "modelId": "closed-circuit",
+    "modelName": "闭合电路欧姆定律",
+    "familyId": "closed-battery",
+    "familyName": "battery",
+    "role": "条件变式",
+    "difficulty": 4,
+    "variantLevel": "L3",
+    "skills": [
+      "等效电路",
+      "功率与能量复核"
+    ],
+    "prerequisites": [
+      "电流与电阻",
+      "串并联电路"
+    ]
+  },
+  "images": [
+    {
+      "src": "assets/problem-images/autumn-lesson13-14/homework-03.webp",
+      "alt": "充电宝给手机充电原题印刷配图"
+    }
+  ]
+}

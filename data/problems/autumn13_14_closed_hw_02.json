@@ -1,0 +1,117 @@
+{
+  "id": "autumn13_14_closed_hw_02",
+  "chapter": "秋季课时13+14：闭合电路欧姆定律",
+  "title": "多2-二极管控制双电源电路",
+  "type": "multiple-choice",
+  "question": "图中 \\(R_1=6R_3,R_2=3R_3\\)，两电源电动势相同、内阻不计，二极管理想。仅闭合 S1 时总功率为 P，判断正确的是（多选）。",
+  "options": [
+    "A. 仅闭合 S1 时 \\(P_{R1}=4P/9\\)",
+    "B. 仅闭合 S1 时 \\(P_{R3}=P/3\\)",
+    "C. 仅闭合 S2 时 \\(P_{R2}=9P/16\\)",
+    "D. 仅闭合 S2 时总功率为 \\(4P/3\\)"
+  ],
+  "answer": "BC",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "先按电源极性判断二极管通断，再化简串并联。S1 时二极管导通，S2 时截止。",
+    "sharedFormula": "\\[R_{S1}=(R_1\\parallel R_2)+R_3=3R_3,\\qquad R_{S2}=R_2+R_3=4R_3\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "independent-statements"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与等效模型",
+      "content": "先按电源极性判断二极管通断，再化简串并联。S1 时二极管导通，S2 时截止。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[R_{S1}=(R_1\\parallel R_2)+R_3=3R_3,\\qquad R_{S2}=R_2+R_3=4R_3\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导",
+      "content": "S1 时 R3 占总电阻的 1/3，故其功率为 P/3；R1 功率为 \\(2P/9\\)。S2 时总功率为 \\(E^2/(4R_3)=3P/4\\)，其中 R2 占 3/4，故 \\(P_{R2}=9P/16\\)。"
+    },
+    {
+      "stepId": 4,
+      "title": "逐项判断",
+      "content": "A 错误。\n\nB 正确。\n\nC 正确。\n\nD 错误。"
+    },
+    {
+      "stepId": 5,
+      "title": "结论与复核",
+      "content": "答案为 **BC**。复核题型、方向、单位、极限状态与原题所问均一致。"
+    }
+  ],
+  "knowledge": [
+    "闭合电路欧姆定律",
+    "二极管控制双电源电路"
+  ],
+  "practice": {
+    "title": "进阶近似题：二极管控制双电源电路的结构迁移",
+    "question": "保持“二极管控制双电源电路”的核心考点，改变电源内阻、连接方式或工作状态，重新求工作点、功率或电表示数，并说明变化方向。",
+    "answer": "先重画改变后的等效电路，再由闭合电路欧姆定律和能量守恒求解。",
+    "thinking": "近似题改变约束或过程结构，不只替换数值；必须重新判断是否为纯电阻、稳态以及是否满足功率匹配条件。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "closed_circuit_model",
+    "variant": "diode_sources",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“二极管控制双电源电路”原题展示电流、端电压、功率或暂态变化。",
+    "params": {
+      "emf": {
+        "label": "电动势",
+        "value": 6,
+        "min": 2,
+        "max": 12,
+        "step": 1,
+        "unit": "V"
+      },
+      "load": {
+        "label": "外电阻",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "unit": "Ω"
+      }
+    },
+    "timeline": {
+      "duration": 7,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "电磁学",
+    "topic": "秋季课时13+14：闭合电路欧姆定律",
+    "modelId": "closed-circuit",
+    "modelName": "闭合电路欧姆定律",
+    "familyId": "closed-diode-circuit",
+    "familyName": "diode-circuit",
+    "role": "条件变式",
+    "difficulty": 4,
+    "variantLevel": "L3",
+    "skills": [
+      "等效电路",
+      "功率与能量复核"
+    ],
+    "prerequisites": [
+      "电流与电阻",
+      "串并联电路"
+    ]
+  },
+  "images": [
+    {
+      "src": "assets/problem-images/autumn-lesson13-14/homework-02.webp",
+      "alt": "二极管控制双电源电路原题印刷配图"
+    }
+  ]
+}
