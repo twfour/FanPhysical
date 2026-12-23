@@ -79,6 +79,7 @@ SUPPORTED_ANIMATION_TYPES = {
     "electric_particle_model",
     "circuit_model",
     "closed_circuit_model",
+    "shm_model",
     "projectile",
     "spring_balance",
     "force_diagram",

@@ -6515,6 +6515,272 @@
       "explorationStages": 2,
       "hasTransfer": true,
       "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_course_01",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "课1-机械振动的识别",
+      "knowledge": [
+        "简谐运动",
+        "机械振动的识别"
+      ],
+      "familyId": "shm-concept",
+      "familyName": "concept",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_course_02",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "课2-振子由端点趋近平衡位置",
+      "knowledge": [
+        "简谐运动",
+        "振子由端点趋近平衡位置"
+      ],
+      "familyId": "shm-kinematics",
+      "familyName": "kinematics",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_course_03",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "课3-振动图像判读",
+      "knowledge": [
+        "简谐运动",
+        "振动图像判读"
+      ],
+      "familyId": "shm-graph",
+      "familyName": "graph",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_course_04",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "课4-位移速度加速度图像",
+      "knowledge": [
+        "简谐运动",
+        "位移速度加速度图像"
+      ],
+      "familyId": "shm-graph",
+      "familyName": "graph",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_course_05",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "课5-振动图像基本量",
+      "knowledge": [
+        "简谐运动",
+        "振动图像基本量"
+      ],
+      "familyId": "shm-graph",
+      "familyName": "graph",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_course_06",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "课6-同一点第三次经过时间",
+      "knowledge": [
+        "简谐运动",
+        "同一点第三次经过时间"
+      ],
+      "familyId": "shm-phase",
+      "familyName": "phase",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_course_07",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "课7-已知初态求位置与最短时间",
+      "knowledge": [
+        "简谐运动",
+        "已知初态求位置与最短时间"
+      ],
+      "familyId": "shm-phase",
+      "familyName": "phase",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_hw_01",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "单1-漂浮玻璃管的简谐运动",
+      "knowledge": [
+        "简谐运动",
+        "漂浮玻璃管的简谐运动"
+      ],
+      "familyId": "shm-vertical",
+      "familyName": "vertical",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_hw_02",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "单2-振动方程判读",
+      "knowledge": [
+        "简谐运动",
+        "振动方程判读"
+      ],
+      "familyId": "shm-phase",
+      "familyName": "phase",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_hw_03",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "单3-端点出发的振动方程",
+      "knowledge": [
+        "简谐运动",
+        "端点出发的振动方程"
+      ],
+      "familyId": "shm-kinematics",
+      "familyName": "kinematics",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_hw_04",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "单4-两次经过同一点",
+      "knowledge": [
+        "简谐运动",
+        "两次经过同一点"
+      ],
+      "familyId": "shm-phase",
+      "familyName": "phase",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_hw_05",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "单5-弹力时间图像",
+      "knowledge": [
+        "简谐运动",
+        "弹力时间图像"
+      ],
+      "familyId": "shm-vertical",
+      "familyName": "vertical",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_hw_06",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "单6-双振子速度图像比较",
+      "knowledge": [
+        "简谐运动",
+        "双振子速度图像比较"
+      ],
+      "familyId": "shm-comparison",
+      "familyName": "comparison",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_hw_07",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "单7-浮筷振动方程",
+      "knowledge": [
+        "简谐运动",
+        "浮筷振动方程"
+      ],
+      "familyId": "shm-vertical",
+      "familyName": "vertical",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_hw_08",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "多8-正弦振动图像",
+      "knowledge": [
+        "简谐运动",
+        "正弦振动图像"
+      ],
+      "familyId": "shm-graph",
+      "familyName": "graph",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_hw_09",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "多9-竖直振子图像与弹性势能",
+      "knowledge": [
+        "简谐运动",
+        "竖直振子图像与弹性势能"
+      ],
+      "familyId": "shm-vertical",
+      "familyName": "vertical",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_hw_10",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "多10-剪线后的竖直弹簧振子",
+      "knowledge": [
+        "简谐运动",
+        "剪线后的竖直弹簧振子"
+      ],
+      "familyId": "shm-vertical",
+      "familyName": "vertical",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_hw_11",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "多11-橡皮泥碰撞弹簧系统",
+      "knowledge": [
+        "简谐运动",
+        "橡皮泥碰撞弹簧系统"
+      ],
+      "familyId": "shm-energy",
+      "familyName": "energy",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn15_shm_hw_12",
+      "chapter": "秋季课时15：简谐振动及其描述",
+      "title": "多12-依次经过两点的振幅周期",
+      "knowledge": [
+        "简谐运动",
+        "依次经过两点的振幅周期"
+      ],
+      "familyId": "shm-phase",
+      "familyName": "phase",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
     }
   ]
 }

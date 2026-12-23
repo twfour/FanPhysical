@@ -729,6 +729,7 @@ var problemRuntimeScriptMap = {
   electric_particle_model: ["/fan/assets/scenes/electric-particle.js"],
   circuit_model: ["/fan/assets/scenes/circuit-model.js"],
   closed_circuit_model: ["/fan/assets/scenes/closed-circuit.js"],
+  shm_model: ["/fan/assets/scenes/simple-harmonic-motion.js"],
   required_one_test_model: ["/fan/assets/scenes/required-one-test.js"],
   required_two_test_model: ["/fan/assets/scenes/required-two-test.js"]
 };

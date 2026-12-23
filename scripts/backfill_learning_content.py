@@ -272,6 +272,17 @@ MODEL_PROFILES = {
 
 
 MODEL_PROFILES.update({
+    "simple-harmonic-motion": {
+        "first": "先确定平衡位置、正方向和初始运动方向，再从振幅、周期与初相建立运动方程",
+        "principle": r"\[x=A\sin(\omega t+\varphi),\qquad v=\omega A\cos(\omega t+\varphi),\qquad a=-\omega^2x\]",
+        "misconception": "只看位移大小而忽略速度方向，或把竖直弹簧相对平衡位置的位移直接当成弹簧实际形变量",
+        "invariant": "理想简谐运动的状态由相位唯一确定；加速度始终与相对平衡位置的位移反向",
+        "reality": "减振器、振动传感器与结构振动监测",
+        "scene": "车辆悬架、建筑振动监测、扬声器和传感器都要测量振幅、频率、相位以及能量随时间的转化。",
+        "mapping": "题目中的振子、弹簧和位移图像对应现实系统中的振动部件、等效刚度与传感器时序信号。",
+        "factors": ["真实系统通常存在阻尼，振幅会逐渐衰减。", "大振幅、非线性弹性和外界驱动会使周期与波形偏离理想正弦。"],
+        "resource": "mechanical",
+    },
     "closed-circuit": {
         "first": "先标出电源电动势、内阻和外电路节点，再判断元件是否为纯电阻以及电容是否处于稳态",
         "principle": r"\[I=\frac{E}{R+r},\qquad U=E-Ir,\qquad EI=UI+I^2r\]",
