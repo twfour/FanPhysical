@@ -1,0 +1,287 @@
+{
+  "id": "autumn16_pendulum_course_04",
+  "chapter": "秋季课时16：单摆与受迫振动",
+  "title": "课4-列车上坡停车时间",
+  "type": "calculation",
+  "question": "长为 L 的列车无动力、无摩擦地驶上倾角为 \\(\\alpha\\) 的斜坡，停车时仍有一部分在水平面上。求从车头开始上坡到列车停下的时间。",
+  "options": [],
+  "answer": "\\(t=\\dfrac{\\pi}{2}\\sqrt{\\dfrac{L}{g\\sin\\alpha}}\\)",
+  "analysis": {
+    "title": "解析",
+    "sharedThinking": "设进入斜坡的列车长度为 x，坡上部分质量为 \\(Mx/L\\)，沿坡方向的重力分量构成与 x 成正比的回复力。",
+    "sharedFormula": "\\[M\\ddot x=-\\frac{Mx}{L}g\\sin\\alpha,\\qquad \\omega=\\sqrt{\\frac{g\\sin\\alpha}{L}}\\]"
+  },
+  "analysisPresentation": {
+    "collapseEachStep": true,
+    "optionMode": "shared-solution"
+  },
+  "steps": [
+    {
+      "stepId": 1,
+      "title": "条件提取与解题思路",
+      "content": "设进入斜坡的列车长度为 x，坡上部分质量为 \\(Mx/L\\)，沿坡方向的重力分量构成与 x 成正比的回复力。"
+    },
+    {
+      "stepId": 2,
+      "title": "对应公式",
+      "content": "\\[M\\ddot x=-\\frac{Mx}{L}g\\sin\\alpha,\\qquad \\omega=\\sqrt{\\frac{g\\sin\\alpha}{L}}\\]"
+    },
+    {
+      "stepId": 3,
+      "title": "完整推导与逐项判断",
+      "content": "车头刚上坡时 \\(x=0\\) 且速度最大，停车时 x 首次达到最大值，对应简谐运动的四分之一周期。因此 \\(t=\\pi/(2\\omega)=\\frac\\pi2\\sqrt{L/(g\\sin\\alpha)}\\)。"
+    },
+    {
+      "stepId": 4,
+      "title": "答案",
+      "content": "\\(t=\\dfrac{\\pi}{2}\\sqrt{\\dfrac{L}{g\\sin\\alpha}}\\)"
+    }
+  ],
+  "knowledge": [
+    "单摆与受迫振动",
+    "列车上坡停车时间"
+  ],
+  "practice": {
+    "title": "进阶近似题：列车上坡停车时间的模型迁移",
+    "question": "在“列车上坡停车时间”的核心模型上改变重力场、阻尼、驱动频率或几何约束，判断关键物理量如何变化，并完成必要的定量推导。",
+    "answer": "先识别自由振动或受迫振动，再由固有频率、驱动频率、阻尼和几何约束确定周期、振幅与相位关系。",
+    "thinking": "这不是简单换数字：先确认系统的有效摆长、等效重力和驱动来源，再判断是否接近共振以及是否需要分阶段建模。",
+    "difficulty": "equal-or-higher"
+  },
+  "animation": {
+    "enabled": true,
+    "level": "animated",
+    "type": "shm_model",
+    "variant": "train_slope",
+    "playable": true,
+    "interactive": true,
+    "notes": "按“列车上坡停车时间”展示运动过程与对应图像。",
+    "params": {
+      "amplitude": {
+        "label": "振幅",
+        "value": 24,
+        "min": 8,
+        "max": 40,
+        "step": 2,
+        "unit": "°"
+      },
+      "period": {
+        "label": "周期",
+        "value": 4,
+        "min": 1,
+        "max": 8,
+        "step": 0.5,
+        "unit": "s"
+      }
+    },
+    "timeline": {
+      "duration": 8,
+      "loop": false
+    }
+  },
+  "taxonomy": {
+    "module": "机械振动",
+    "topic": "秋季课时16：单摆与受迫振动",
+    "modelId": "pendulum-forced-vibration",
+    "modelName": "单摆与受迫振动",
+    "familyId": "pendulum-shm-proof",
+    "familyName": "shm-proof",
+    "role": "母题",
+    "difficulty": 3,
+    "variantLevel": "L2",
+    "skills": [
+      "单摆周期",
+      "受迫振动与共振"
+    ],
+    "prerequisites": [
+      "简谐运动",
+      "机械能守恒"
+    ]
+  },
+  "images": [
+    {
+      "src": "assets/problem-images/autumn-lesson16/course-04.webp",
+      "alt": "列车上坡停车时间原题印刷配图"
+    }
+  ],
+  "learningPath": {
+    "familyId": "pendulum-shm-proof",
+    "familyName": "shm-proof",
+    "currentDifficulty": 3,
+    "currentLevel": "L2",
+    "mother": {
+      "id": "autumn16_pendulum_course_03",
+      "title": "课3-地球隧道中的简谐运动",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "difficulty": 3,
+      "variantLevel": "L2",
+      "role": "母题"
+    },
+    "familyFocus": {
+      "observe": "单摆周期",
+      "misconception": "把受迫振动频率误认为固有频率，或把振幅变化误判为周期变化",
+      "invariant": "小角单摆的固有周期由系统参数决定；稳定受迫振动的频率由驱动力决定，频率接近时振幅显著增大",
+      "formula": "\\[M_r=\\frac43\\pi r^3\\rho,\\quad F=-\\frac{GM_rm}{r^2}=-\\frac{4\\pi G\\rho m}{3}r\\]"
+    },
+    "levels": [
+      {
+        "label": "概念识别",
+        "difficulty": 1,
+        "goal": "辨认“单摆周期”涉及的研究对象、方向和基本物理量。",
+        "task": "不计算，指出题面中决定“单摆周期”的条件，并说明公式中每个量的物理意义。",
+        "variantLevel": "L0",
+        "virtual": true,
+        "check": "能说清“单摆周期”的对象、方向、量纲和适用条件。"
+      },
+      {
+        "label": "直接建模",
+        "difficulty": 2,
+        "goal": "在单一过程中直接调用“shm-proof”的主关系。",
+        "task": "保留原模型，只给一组完整条件；先写 \\[M\\ddot x=-\\frac{Mx}{L}g\\sin\\alpha,\\qquad \\omega=\\sqrt{\\frac{g\\sin\\alpha}{L}}\\]，再说明“受迫振动与共振”如何进入方程。",
+        "variantLevel": "L1",
+        "virtual": true,
+        "check": "能先写出 \\[M\\ddot x=-\\frac{Mx}{L}g\\sin\\alpha,\\qquad \\omega=\\sqrt{\\frac{g\\sin\\alpha}{L}}\\]，再代入条件并得到量纲正确的结果。"
+      },
+      {
+        "id": "autumn16_pendulum_course_03",
+        "title": "课3-地球隧道中的简谐运动",
+        "chapter": "秋季课时16：单摆与受迫振动",
+        "difficulty": 3,
+        "variantLevel": "L2",
+        "role": "母题",
+        "virtual": false,
+        "label": "条件变化"
+      },
+      {
+        "label": "综合迁移",
+        "difficulty": 5,
+        "goal": "在多阶段或跨知识点情境中识别并复用该题族。",
+        "task": "把过程分段，并把“单摆周期”与另一条物理规律联立；说明分段点及最终边界检查。",
+        "variantLevel": "L3",
+        "virtual": true,
+        "check": "能正确分段、说明每段所用规律，并在连接处检查状态连续性与临界边界。"
+      }
+    ],
+    "peer": {
+      "id": "autumn16_pendulum_course_03",
+      "title": "课3-地球隧道中的简谐运动",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "difficulty": 3,
+      "variantLevel": "L2",
+      "role": "母题"
+    }
+  },
+  "studentExploration": {
+    "generatedBy": "backfill_learning_content_v1",
+    "title": "从“shm-proof”开始探索",
+    "opening": "先把“课4-列车上坡停车时间”还原成可复用的物理模型。下面两步先要求预测和解释，再展开检验。",
+    "stages": [
+      {
+        "title": "先排除本题最容易出现的误判",
+        "prompt": "暂不代入数据。阅读“课4-列车上坡停车时间”后，判断为什么“把受迫振动频率误认为固有频率，或把振幅变化误判为周期变化”会导致错误，再写出研究对象、过程边界和首先要确定的“单摆周期、受迫振动与共振”。",
+        "thought": "最值得警惕的不是算错，而是：把受迫振动频率误认为固有频率，或把振幅变化误判为周期变化。",
+        "check": "先执行：先区分自由振动与受迫振动，再确定有效摆长、等效重力、固有频率和驱动频率。再检查题设中的方向、接触、阶段或临界条件是否已经进入模型。",
+        "correction": "本题解析中的关键关系为：\n\n\\[M\\ddot x=-\\frac{Mx}{L}g\\sin\\alpha,\\qquad \\omega=\\sqrt{\\frac{g\\sin\\alpha}{L}}\\]\n\n先建立关系，再决定哪些数值需要代入。",
+        "takeaway": "本题族的母题动作是“先区分自由振动与受迫振动，再确定有效摆长、等效重力、固有频率和驱动频率”；看到新情境时应复用这个动作，而不是复用答案。",
+        "animationPreset": {
+          "params": {
+            "amplitude": 24
+          },
+          "progress": 0.0,
+          "play": true,
+          "caption": "已切换到“shm-proof”的起始观察状态，请核对动画与图表中的关键量。"
+        }
+      },
+      {
+        "title": "观察会使“单摆周期”发生转折的条件",
+        "prompt": "改变动画中的一个关键参数，指出哪个时刻、方向、图像趋势或临界条件最先发生变化；再说明“小角单摆的固有周期由系统参数决定；稳定受迫振动的频率由驱动力决定，频率接近时振幅显著增大”为什么仍成立。",
+        "thought": "若只比较动画外观，我可能忽略“受迫振动与共振”已经改变。",
+        "check": "把变化前后都放回关系：\n\n\\[M\\ddot x=-\\frac{Mx}{L}g\\sin\\alpha,\\qquad \\omega=\\sqrt{\\frac{g\\sin\\alpha}{L}}\\]\n\n逐项区分模型不变量与由参数决定的结果。",
+        "correction": "真正保持的是：小角单摆的固有周期由系统参数决定；稳定受迫振动的频率由驱动力决定，频率接近时振幅显著增大。数值结论需要在新条件下重新计算并检查边界。",
+        "takeaway": "与同题族其他题相比，本题真正需要追踪的是“单摆周期、受迫振动与共振”如何受条件变化控制。",
+        "animationPreset": {
+          "params": {
+            "amplitude": 40
+          },
+          "progress": 0.72,
+          "play": false,
+          "caption": "已切换到“shm-proof”的条件变化状态，请核对动画与图表中的关键量。"
+        }
+      }
+    ]
+  },
+  "realLifeCase": {
+    "generatedBy": "backfill_learning_content_v1",
+    "title": "摆钟校准、结构减振与旋转机械故障诊断：现实中的“shm-proof”",
+    "scene": "摆钟、发动机转速计、建筑调谐质量阻尼器和机械共振筛都利用或抑制振动系统对周期驱动的响应。",
+    "mapping": "题目中的摆长、固有频率、驱动频率和阻尼分别对应现实设备的几何参数、结构模态、外界激励和能量耗散。 当前题目“课4-列车上坡停车时间”训练的“单摆周期、受迫振动与共振”正是完成这种映射时需要识别的量。",
+    "sharedModel": "本题可使用关系：\n\n\\[M\\ddot x=-\\frac{Mx}{L}g\\sin\\alpha,\\qquad \\omega=\\sqrt{\\frac{g\\sin\\alpha}{L}}\\]\n\n更一般的模型关系是：\n\n\\[T_0=2\\pi\\sqrt{\\frac{L}{g_{效}}},\\qquad f_{稳态}=f_{驱}\\]\n\n小角单摆的固有周期由系统参数决定；稳定受迫振动的频率由驱动力决定，频率接近时振幅显著增大，因而动画与现实案例共享同一控制结构。",
+    "realityFactors": [
+      "真实摆的摆角过大时不再严格等时。",
+      "空气阻力、轴摩擦和结构阻尼会降低并展宽共振峰。"
+    ],
+    "authoritativeResources": [
+      {
+        "platform": "OpenStax",
+        "kind": "开放教材（英文）",
+        "title": "机械能、摩擦与能量转化",
+        "url": "https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy",
+        "useFor": "用交互或教材内容复核本题涉及的“单摆周期、受迫振动与共振”，并把资源中的变量对应回题目的动画与图表。",
+        "matchReason": "该资源覆盖“单摆与受迫振动”的核心关系，可用于检验本题所属“shm-proof”题族的建模步骤。"
+      }
+    ],
+    "question": "把“课4-列车上坡停车时间”改写成上述现实场景后，应测量哪三个物理量，怎样用同一主关系判断结果是否满足安全或运行边界？",
+    "answer": "先测量题目所对应的状态量、控制参数和边界量，再按“先区分自由振动与受迫振动，再确定有效摆长、等效重力、固有频率和驱动频率”建立模型。可先使用：\n\n\\[M\\ddot x=-\\frac{Mx}{L}g\\sin\\alpha,\\qquad \\omega=\\sqrt{\\frac{g\\sin\\alpha}{L}}\\]\n\n把测量值代入后，还必须检查方向、接触、阶段或临界条件；只有主方程和边界条件同时满足，现实结论才成立。",
+    "rubric": [
+      "指出现实对象与题目研究对象、过程边界的对应关系。",
+      "写出或说明关系 \\[M\\ddot x=-\\frac{Mx}{L}g\\sin\\alpha,\\qquad \\omega=\\sqrt{\\frac{g\\sin\\alpha}{L}}\\]，并解释关键变量。",
+      "说明至少一个现实修正因素，并完成安全或临界条件检查。"
+    ]
+  },
+  "learningCycle": {
+    "generatedBy": "backfill_learning_content_v1",
+    "intervalDays": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "review": {
+      "title": "延时复习：迁移“shm-proof”",
+      "prompt": "检验自己是否真正掌握“shm-proof”时，应选择哪种分析方式？",
+      "answer": "C",
+      "explanation": "同题族迁移时应保留“小角单摆的固有周期由系统参数决定；稳定受迫振动的频率由驱动力决定，频率接近时振幅显著增大”这一模型不变量，同时根据新条件重算参数结果并重新检查边界。",
+      "options": [
+        {
+          "value": "A",
+          "text": "题目名称相似，原题的数值答案可以直接沿用",
+          "diagnosis": {
+            "tag": "只看表面情境",
+            "feedback": "同一模型不等于同一参数，数值答案通常不能直接迁移。"
+          }
+        },
+        {
+          "value": "B",
+          "text": "只要公式相同，就不需要重新判断研究对象和过程",
+          "diagnosis": {
+            "tag": "忽略模型前提",
+            "feedback": "公式的物理量定义依赖研究对象、方向和过程边界。"
+          }
+        },
+        {
+          "value": "C",
+          "text": "保留核心模型，重新代入条件并检查适用范围与临界边界"
+        },
+        {
+          "value": "D",
+          "text": "动画看起来连续，就说明整个过程只能使用一个方程",
+          "diagnosis": {
+            "tag": "忽略分段",
+            "feedback": "接触、受力或运动性质改变时，即使画面连续也必须分段。"
+          }
+        }
+      ]
+    }
+  }
+}

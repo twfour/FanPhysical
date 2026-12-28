@@ -2027,6 +2027,86 @@
     {
       "id": "autumn15_shm_hw_12",
       "file": "autumn15_shm_hw_12.json"
+    },
+    {
+      "id": "autumn16_pendulum_course_01",
+      "file": "autumn16_pendulum_course_01.json"
+    },
+    {
+      "id": "autumn16_pendulum_course_02",
+      "file": "autumn16_pendulum_course_02.json"
+    },
+    {
+      "id": "autumn16_pendulum_course_03",
+      "file": "autumn16_pendulum_course_03.json"
+    },
+    {
+      "id": "autumn16_pendulum_course_04",
+      "file": "autumn16_pendulum_course_04.json"
+    },
+    {
+      "id": "autumn16_pendulum_course_05",
+      "file": "autumn16_pendulum_course_05.json"
+    },
+    {
+      "id": "autumn16_pendulum_course_06",
+      "file": "autumn16_pendulum_course_06.json"
+    },
+    {
+      "id": "autumn16_pendulum_course_07",
+      "file": "autumn16_pendulum_course_07.json"
+    },
+    {
+      "id": "autumn16_pendulum_course_08",
+      "file": "autumn16_pendulum_course_08.json"
+    },
+    {
+      "id": "autumn16_pendulum_course_09",
+      "file": "autumn16_pendulum_course_09.json"
+    },
+    {
+      "id": "autumn16_pendulum_hw_01",
+      "file": "autumn16_pendulum_hw_01.json"
+    },
+    {
+      "id": "autumn16_pendulum_hw_02",
+      "file": "autumn16_pendulum_hw_02.json"
+    },
+    {
+      "id": "autumn16_pendulum_hw_03",
+      "file": "autumn16_pendulum_hw_03.json"
+    },
+    {
+      "id": "autumn16_pendulum_hw_04",
+      "file": "autumn16_pendulum_hw_04.json"
+    },
+    {
+      "id": "autumn16_pendulum_hw_05",
+      "file": "autumn16_pendulum_hw_05.json"
+    },
+    {
+      "id": "autumn16_pendulum_hw_06",
+      "file": "autumn16_pendulum_hw_06.json"
+    },
+    {
+      "id": "autumn16_pendulum_hw_07",
+      "file": "autumn16_pendulum_hw_07.json"
+    },
+    {
+      "id": "autumn16_pendulum_hw_08",
+      "file": "autumn16_pendulum_hw_08.json"
+    },
+    {
+      "id": "autumn16_pendulum_hw_09",
+      "file": "autumn16_pendulum_hw_09.json"
+    },
+    {
+      "id": "autumn16_pendulum_hw_10",
+      "file": "autumn16_pendulum_hw_10.json"
+    },
+    {
+      "id": "autumn16_pendulum_hw_11",
+      "file": "autumn16_pendulum_hw_11.json"
     }
   ]
 }

@@ -6781,6 +6781,286 @@
       "explorationStages": 2,
       "hasTransfer": true,
       "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_course_01",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "课1-圆弧滑块与自由落体竞时",
+      "knowledge": [
+        "单摆与受迫振动",
+        "圆弧滑块与自由落体竞时"
+      ],
+      "familyId": "pendulum-pendulum-period",
+      "familyName": "pendulum-period",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_course_02",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "课2-摆钟准确摆长",
+      "knowledge": [
+        "单摆与受迫振动",
+        "摆钟准确摆长"
+      ],
+      "familyId": "pendulum-pendulum-period",
+      "familyName": "pendulum-period",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_course_03",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "课3-地球隧道中的简谐运动",
+      "knowledge": [
+        "单摆与受迫振动",
+        "地球隧道中的简谐运动"
+      ],
+      "familyId": "pendulum-shm-proof",
+      "familyName": "shm-proof",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_course_04",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "课4-列车上坡停车时间",
+      "knowledge": [
+        "单摆与受迫振动",
+        "列车上坡停车时间"
+      ],
+      "familyId": "pendulum-shm-proof",
+      "familyName": "shm-proof",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_course_05",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "课5-转速计共振读数",
+      "knowledge": [
+        "单摆与受迫振动",
+        "转速计共振读数"
+      ],
+      "familyId": "pendulum-forced-vibration",
+      "familyName": "forced-vibration",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_course_06",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "课6-多单摆受迫振动",
+      "knowledge": [
+        "单摆与受迫振动",
+        "多单摆受迫振动"
+      ],
+      "familyId": "pendulum-forced-vibration",
+      "familyName": "forced-vibration",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_course_07",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "课7-双振子受迫振动比较",
+      "knowledge": [
+        "单摆与受迫振动",
+        "双振子受迫振动比较"
+      ],
+      "familyId": "pendulum-forced-vibration",
+      "familyName": "forced-vibration",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_course_08",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "课8-共振的利用与防止",
+      "knowledge": [
+        "单摆与受迫振动",
+        "共振的利用与防止"
+      ],
+      "familyId": "pendulum-resonance",
+      "familyName": "resonance",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_course_09",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "课9-共振筛调谐",
+      "knowledge": [
+        "单摆与受迫振动",
+        "共振筛调谐"
+      ],
+      "familyId": "pendulum-resonance",
+      "familyName": "resonance",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_hw_01",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "单1-月球单摆共振曲线",
+      "knowledge": [
+        "单摆与受迫振动",
+        "月球单摆共振曲线"
+      ],
+      "familyId": "pendulum-pendulum-resonance",
+      "familyName": "pendulum-resonance",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_hw_02",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "单2-子弹射入沙袋单摆",
+      "knowledge": [
+        "单摆与受迫振动",
+        "子弹射入沙袋单摆"
+      ],
+      "familyId": "pendulum-pendulum-period",
+      "familyName": "pendulum-period",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_hw_03",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "单3-单摆测行星自转周期",
+      "knowledge": [
+        "单摆与受迫振动",
+        "单摆测行星自转周期"
+      ],
+      "familyId": "pendulum-pendulum-period",
+      "familyName": "pendulum-period",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_hw_04",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "单4-钉子改变摆长的单摆",
+      "knowledge": [
+        "单摆与受迫振动",
+        "钉子改变摆长的单摆"
+      ],
+      "familyId": "pendulum-variable-pendulum",
+      "familyName": "variable-pendulum",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_hw_05",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "单5-单摆拉力时间图像",
+      "knowledge": [
+        "单摆与受迫振动",
+        "单摆拉力时间图像"
+      ],
+      "familyId": "pendulum-pendulum-force",
+      "familyName": "pendulum-force",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_hw_06",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "单6-多单摆共振实验",
+      "knowledge": [
+        "单摆与受迫振动",
+        "多单摆共振实验"
+      ],
+      "familyId": "pendulum-forced-vibration",
+      "familyName": "forced-vibration",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_hw_07",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "单7-偏心轮驱动弹簧振子",
+      "knowledge": [
+        "单摆与受迫振动",
+        "偏心轮驱动弹簧振子"
+      ],
+      "familyId": "pendulum-forced-vibration",
+      "familyName": "forced-vibration",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_hw_08",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "多8-单摆拉力图像复核",
+      "knowledge": [
+        "单摆与受迫振动",
+        "单摆拉力图像复核"
+      ],
+      "familyId": "pendulum-pendulum-force",
+      "familyName": "pendulum-force",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_hw_09",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "多9-单摆共振曲线比较",
+      "knowledge": [
+        "单摆与受迫振动",
+        "单摆共振曲线比较"
+      ],
+      "familyId": "pendulum-pendulum-resonance",
+      "familyName": "pendulum-resonance",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_hw_10",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "多10-调谐质量阻尼器",
+      "knowledge": [
+        "单摆与受迫振动",
+        "调谐质量阻尼器"
+      ],
+      "familyId": "pendulum-damped-forced",
+      "familyName": "damped-forced",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
+    },
+    {
+      "id": "autumn16_pendulum_hw_11",
+      "chapter": "秋季课时16：单摆与受迫振动",
+      "title": "多11-阻尼振动图像",
+      "knowledge": [
+        "单摆与受迫振动",
+        "阻尼振动图像"
+      ],
+      "familyId": "pendulum-damped-vibration",
+      "familyName": "damped-vibration",
+      "explorationStages": 2,
+      "hasTransfer": true,
+      "rubricPoints": 3
     }
   ]
 }

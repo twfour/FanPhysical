@@ -272,6 +272,17 @@ MODEL_PROFILES = {
 
 
 MODEL_PROFILES.update({
+    "pendulum-forced-vibration": {
+        "first": "先区分自由振动与受迫振动，再确定有效摆长、等效重力、固有频率和驱动频率",
+        "principle": r"\[T_0=2\pi\sqrt{\frac{L}{g_{效}}},\qquad f_{稳态}=f_{驱}\]",
+        "misconception": "把受迫振动频率误认为固有频率，或把振幅变化误判为周期变化",
+        "invariant": "小角单摆的固有周期由系统参数决定；稳定受迫振动的频率由驱动力决定，频率接近时振幅显著增大",
+        "reality": "摆钟校准、结构减振与旋转机械故障诊断",
+        "scene": "摆钟、发动机转速计、建筑调谐质量阻尼器和机械共振筛都利用或抑制振动系统对周期驱动的响应。",
+        "mapping": "题目中的摆长、固有频率、驱动频率和阻尼分别对应现实设备的几何参数、结构模态、外界激励和能量耗散。",
+        "factors": ["真实摆的摆角过大时不再严格等时。", "空气阻力、轴摩擦和结构阻尼会降低并展宽共振峰。"],
+        "resource": "mechanical",
+    },
     "simple-harmonic-motion": {
         "first": "先确定平衡位置、正方向和初始运动方向，再从振幅、周期与初相建立运动方程",
         "principle": r"\[x=A\sin(\omega t+\varphi),\qquad v=\omega A\cos(\omega t+\varphi),\qquad a=-\omega^2x\]",
